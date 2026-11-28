@@ -1,9 +1,9 @@
 {
  "uf": "PR",
  "nome": "Paraná",
- "versao": "2026-11-26",
+ "versao": "2026-11-27",
  "extraido_em": "2026-11-21",
- "aviso": "Extração PARCIAL e CAUTELOSA do RICMS-PR, Anexo IX (substituição tributária), texto da Sefa-PR atualizado até o Decreto 15.266, de 5.10.2026. Entraram só os itens com CEST e NCM que batem com a lista nacional (Convênio ICMS 142/2018); itens revogados e blocos de redação antiga foram ignorados; itens sem CEST ficaram de fora. A MVA vem da Resolução SEFA 571/2019 no texto consolidado da Sefa-PR (sefanet.pr.gov.br), que incorpora as alterações até a Resolução SEFA 1.245/2025 (efeitos de 1º/04/2026 para cosméticos e materiais de construção); não verifiquei se há resolução posterior. Item sem MVA aqui NÃO significa MVA zero (o texto pode trazer outra forma de cálculo, ou o item não foi lido com segurança). Sem alíquotas, listas e benefícios do Paraná. Tudo pendente de validação do tributarista: use para perguntar ao contador, não para afirmar. Em 26/11/2026 entraram cerveja, chope e as demais bebidas que faltavam no art. 24 e saíram as posições revogadas desse artigo; os outros artigos não foram reconferidos quanto a revogações.",
+ "aviso": "Extração PARCIAL e CAUTELOSA do RICMS-PR, Anexo IX (substituição tributária), texto da Sefa-PR atualizado até o Decreto 15.266, de 5.10.2026. Entraram só os itens com CEST e NCM que batem com a lista nacional (Convênio ICMS 142/2018); itens revogados e blocos de redação antiga foram ignorados; itens sem CEST ficaram de fora. A MVA vem da Resolução SEFA 571/2019 no texto consolidado da Sefa-PR (sefanet.pr.gov.br), que incorpora as alterações até a Resolução SEFA 1.245/2025 (efeitos de 1º/04/2026 para cosméticos e materiais de construção); não verifiquei se há resolução posterior. Item sem MVA aqui NÃO significa MVA zero (o texto pode trazer outra forma de cálculo, ou o item não foi lido com segurança). Sem alíquotas, listas e benefícios do Paraná. Tudo pendente de validação do tributarista: use para perguntar ao contador, não para afirmar. Em 26/11/2026 entraram cerveja, chope e as demais bebidas que faltavam no art. 24 e saíram as posições revogadas desse artigo; os outros artigos não foram reconferidos quanto a revogações. Em 27/11/2026 saíram os itens das seções revogadas do Anexo IX (celulares e cartões, artefatos de uso doméstico, papelaria e materiais de limpeza) e entraram lâmpadas (art. 103) e LED (art. 107, item 17).",
  "fontes": [
   "RICMS-PR, Decreto 7.871/2017, Anexo IX (https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/106201707871.pdf)"
  ],
@@ -478,24 +478,6 @@
    "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 3, item 20 (inclui as alterações até a Resolução SEFA 1.245/2025); não conferido se há preço de pauta para a marca; a validar"
   },
   {
-   "p": "852352",
-   "c": "21.063.00",
-   "d": "Cartões inteligentes item classificado no CEST 21.064.00",
-   "f": "RICMS-PR, Anexo IX, art. 26, item 3",
-   "m": "78%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 4, item 2 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "852352",
-   "c": "21.064.00",
-   "d": "Cartões inteligentes (\"sim cards\") 135/2006, 30/2007,",
-   "f": "RICMS-PR, Anexo IX, art. 26, item 4",
-   "m": "78%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 4, item 3 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
    "p": "38151210",
    "c": "01.001.00",
    "d": "Catalizadores em colmeia cerâmica ou metálica para conversão catalítica de gases de escape de veículos e outros catalisadores",
@@ -719,456 +701,6 @@
    "m": "",
    "b": "",
    "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "7013",
-   "c": "14.001.00",
-   "d": "Objetos de vidro para serviço de mesa ou de cozinha 204/2012)",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 1",
-   "m": "69,43%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 6, item 1 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "70133700",
-   "c": "14.002.00",
-   "d": "Outros copos, exceto de vitrocerâmica 204/2012)",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 2",
-   "m": "62,83%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 6, item 2 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "70134290",
-   "c": "14.003.00",
-   "d": "Objetos para serviço de mesa (exceto copos) ou de cozinha, exceto de vitrocerâmica 204/2012)",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 3",
-   "m": "106,53%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 6, item 3 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "39241000",
-   "c": "14.006.00",
-   "d": "Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis 204/2012 e 149/2013)",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 4",
-   "m": "79,77%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 6, item 4 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "39241000",
-   "c": "14.006.01",
-   "d": "Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis 204/2012 e 149/2013)",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 5",
-   "m": "62,81%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 6, item 5 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "69111010",
-   "c": "14.007.00",
-   "d": "Artigos para serviço de mesa ou de cozinha, de porcelana, inclusive os descartáveis - estojos 204/2012)",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 6",
-   "m": "89,82%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 6, item 6 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "69111090",
-   "c": "14.008.00",
-   "d": "Artigos para serviço de mesa ou de cozinha, de porcelana, inclusive os descartáveis - avulsos 204/2012)",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 7",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "69120000",
-   "c": "14.009.00",
-   "d": "Artigos para serviço de mesa ou de cozinha, de cerâmica 204/2012)",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 8",
-   "m": "88,19%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 6, item 8 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "69120000",
-   "c": "14.010.00",
-   "d": "Velas para filtros 204/2012)",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 9",
-   "m": "109,36%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 6, item 9 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "482320",
-   "c": "14.011.00",
-   "d": ".9 Filtros descartáveis para coar café ou chá 204/2012)",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 10",
-   "m": "90,91%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 6, item 10 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "4823",
-   "c": "14.012.00",
-   "d": ".6 Bandejas, travessas, pratos, xícaras ou chávenas, taças, copos e artigos semelhantes, de papel ou cartão",
-   "f": "RICMS-PR, Anexo IX, art. 31, item 11",
-   "m": "127,6%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 6, item 11 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "32131000",
-   "c": "19.001.00",
-   "d": "(Protocolos ICMS 199/2009, 185/2010 e 135/2012)",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 1",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "39162000",
-   "c": "19.002.00",
-   "d": "Espiral - perfil para encadernação, de plástico e outros materiais classificados nas posições 39.01 a 39.14",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 2",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 2 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "39261000",
-   "c": "19.004.00",
-   "d": "Artigos de escritório e artigos escolares de plástico e outros materiais classificados nas posições 39.01 a 39.14, exceto estojos",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 3",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 3 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "4202",
-   "c": "19.005.00",
-   "d": ".1 4202.9 Maletas e pastas para documentos e de estudante, e artefatos",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 4",
-   "m": "67,11%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 4 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "39269090",
-   "c": "19.006.00",
-   "d": "Prancheta de plástico",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 5",
-   "m": "62,03%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 5 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48022090",
-   "c": "19.007.00",
-   "d": "Bobina para fax",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 6",
-   "m": "50,08%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 6 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48119090",
-   "c": "19.007.00",
-   "d": "Bobina para fax",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 6",
-   "m": "50,08%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 6 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "480254",
-   "c": "19.008.00",
-   "d": ".9 Papel seda",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 7",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "48025499",
-   "c": "19.009.00",
-   "d": "Bobina para máquina de calcular, PDV ou equipamentos similares",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 8",
-   "m": "66,65%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 8 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48025799",
-   "c": "19.009.00",
-   "d": "Bobina para máquina de calcular, PDV ou equipamentos similares",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 8",
-   "m": "66,65%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 8 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48162000",
-   "c": "19.009.00",
-   "d": "Bobina para máquina de calcular, PDV ou equipamentos similares",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 8",
-   "m": "66,65%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 8 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "37031010",
-   "c": "19.011.00",
-   "d": "*4802.20.00 *código não está na TIPI/2017",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 10",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 10 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "37031029",
-   "c": "19.011.00",
-   "d": "*4802.20.00 *código não está na TIPI/2017",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 10",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 10 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "37032000",
-   "c": "19.011.00",
-   "d": "*4802.20.00 *código não está na TIPI/2017",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 10",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "37039010",
-   "c": "19.011.00",
-   "d": "*4802.20.00 *código não está na TIPI/2017",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 10",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 10 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "37040000",
-   "c": "19.011.00",
-   "d": "*4802.20.00 *código não está na TIPI/2017",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 10",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 10 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48101390",
-   "c": "19.012.00",
-   "d": "Papel almaço",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 11",
-   "m": "40,1%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 11 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48169010",
-   "c": "19.013.00",
-   "d": "Papel hectográfico",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 12",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 12 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "39202019",
-   "c": "19.014.00",
-   "d": "Papel celofane e tipo celofane",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 13",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 13 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48062000",
-   "c": "19.015.00",
-   "d": "Papel impermeável",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 14",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "48081000",
-   "c": "19.016.00",
-   "d": "Papel crepon Papel fantasia",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 15",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 15 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48102290",
-   "c": "19.017.00",
-   "d": "(Protocolos ICMS 199/2009, 185/2010 e 135/2012)",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 16",
-   "m": "29,6%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 16 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "4809",
-   "c": "19.018.00",
-   "d": "Papel-carbono, papel autocopiativo (exceto os vendidos em rolos de diâmetro igual ou superior a 60 cm e os vendidos em folhas de formato igual ou superior a 60 ",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 17",
-   "m": "61,99%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 17 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "4816",
-   "c": "19.018.00",
-   "d": "Papel-carbono, papel autocopiativo (exceto os vendidos em rolos de diâmetro igual ou superior a 60 cm e os vendidos em folhas de formato igual ou superior a 60 ",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 17",
-   "m": "61,99%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 17 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "4817",
-   "c": "19.019.00",
-   "d": "Envelopes, aerogramas, bilhetes-postais não ilustrados e cartões para correspondência, de papel ou cartão, caixas, sacos e semelhantes, de papel ou cartão, cont",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 18",
-   "m": "51,6%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 18 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48201000",
-   "c": "19.020.00",
-   "d": "Livros de registro e de contabilidade, blocos de notas, de encomendas, de recibos, de apontamentos, de papel para cartas, agendas e artigos semelhantes",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 19",
-   "m": "66,9%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 19 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48202000",
-   "c": "19.021.00",
-   "d": "Cadernos",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 20",
-   "m": "62,71%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 20 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48203000",
-   "c": "19.022.00",
-   "d": "Classificadores, capas para encadernação (exceto as capas para livros) e capas de processos",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 21",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "48204000",
-   "c": "19.023.00",
-   "d": "Formulários em blocos tipo \"manifold\", mesmo com folhas intercaladas de papel-carbono",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 22",
-   "m": "64,42%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 22 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48205000",
-   "c": "19.024.00",
-   "d": "Álbuns para amostras ou para coleções Pastas para documentos, outros artigos escolares, de escritório ou de papelaria, de papel ou cartão e capas para",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 23",
-   "m": "60,58%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 23 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "48209000",
-   "c": "19.025.00",
-   "d": "livros, de papel ou cartão",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 24",
-   "m": "65,85%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 24 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "49090000",
-   "c": "19.026.00",
-   "d": "Cartões postais impressos ou ilustrados, cartões impressos com votos ou mensagens pessoais, mesmo ilustrados, com ou sem envelopes, guarnições ou aplicações (co",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 25",
-   "m": "56,29%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 25 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "96081000",
-   "c": "19.027.00",
-   "d": "Canetas esferográficas",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 26",
-   "m": "49,13%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 26 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "96082000",
-   "c": "19.028.00",
-   "d": "Canetas e marcadores, com ponta de feltro ou com outras pontas porosas",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 27",
-   "m": "44,06%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 27 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "96083000",
-   "c": "19.029.00",
-   "d": "Canetas tinteiro",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 28",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 28 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "9608",
-   "c": "19.030.00",
-   "d": "Outras canetas; sortidos de canetas",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 29",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 29 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "480256",
-   "c": "19.031.00",
-   "d": "Papel cortado \"cutsize\" (tipo A3, A4, ofício I e II, carta e outros)",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 30",
-   "m": "25%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 30 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "52105990",
-   "c": "19.032.00",
-   "d": "Papel camurça",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 31",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 31 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "76071190",
-   "c": "19.033.00",
-   "d": "Papel laminado e papel espelho",
-   "f": "RICMS-PR, Anexo IX, art. 33, item 32",
-   "m": "126,67%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 7, item 32 (inclui as alterações até a Resolução SEFA 1.245/2025)"
   },
   {
    "p": "2205",
@@ -3394,141 +2926,6 @@
    "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 17, item 25 (inclui as alterações até a Resolução SEFA 1.245/2025)"
   },
   {
-   "p": "28289011",
-   "c": "11.001.00",
-   "d": "Água sanitária, branqueador e outros alvejantes",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 1",
-   "m": "52,01%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 18, item 1 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "28289019",
-   "c": "11.001.00",
-   "d": "Água sanitária, branqueador e outros alvejantes",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 1",
-   "m": "52,01%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 18, item 1 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "32064100",
-   "c": "11.001.00",
-   "d": "Água sanitária, branqueador e outros alvejantes",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 1",
-   "m": "52,01%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 18, item 1 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "38089419",
-   "c": "11.001.00",
-   "d": "Água sanitária, branqueador e outros alvejantes",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 1",
-   "m": "52,01%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 18, item 1 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "34012090",
-   "c": "11.002.00",
-   "d": "Sabões, desinfetantes e sanitizantes, todos em pó, flocos, palhetas, grânulos",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 2",
-   "m": "21,24%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 18, item 2 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "34012090",
-   "c": "11.003.00",
-   "d": "Sabões, desinfetantes e sanitizantes, todos líquidos para lavar roupas",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 3",
-   "m": "21,24%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 18, item 3 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "3402",
-   "c": "11.007.00",
-   "d": "limpadores), mesmo contendo sabão, exceto os produtos descritos nos",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 7",
-   "m": "28,85%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 18, item 7 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "38099190",
-   "c": "11.008.00",
-   "d": "Amaciante/suavizante 197/2009, 180/2010 e 110/2011)",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 8",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "39241000",
-   "c": "11.009.00",
-   "d": "Esponjas para limpeza 197/2009, 180/2010 e 110/2011)",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 9",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "39249000",
-   "c": "11.009.00",
-   "d": "Esponjas para limpeza 197/2009, 180/2010 e 110/2011)",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 9",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "68053010",
-   "c": "11.009.00",
-   "d": "Esponjas para limpeza 197/2009, 180/2010 e 110/2011)",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 9",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "68053090",
-   "c": "11.009.00",
-   "d": "Esponjas para limpeza 197/2009, 180/2010 e 110/2011)",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 9",
-   "m": "",
-   "b": "",
-   "bf": "MVA não localizada na Resolução SEFA 571/2019 consolidada: ver o texto da resolução"
-  },
-  {
-   "p": "2207",
-   "c": "11.010.00",
-   "d": "Álcool etílico para limpeza 197/2009, 180/2010, 110/2011 e 91/2014)",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 10",
-   "m": "39,91%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 18, item 10 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "73231000",
-   "c": "11.011.00",
-   "d": "Esponjas e palhas de aço; esponjas para limpeza, polimento ou uso",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 11",
-   "m": "35%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 18, item 11 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
-   "p": "3923",
-   "c": "11.012.00",
-   "d": ".2 Sacos de lixo de conteúdo igual ou inferior a 100",
-   "f": "RICMS-PR, Anexo IX, art. 109, item 12",
-   "m": "54,12%",
-   "b": "MVA",
-   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 18, item 12 (inclui as alterações até a Resolução SEFA 1.245/2025)"
-  },
-  {
    "p": "8467",
    "c": "08.019.00",
    "d": "Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de",
@@ -3547,6 +2944,51 @@
    "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 19, item 2 (inclui as alterações até a Resolução SEFA 1.245/2025)"
   },
   {
+   "p": "8539",
+   "c": "09.001.00",
+   "d": "Lâmpadas elétricas",
+   "f": "RICMS-PR, Anexo IX, art. 103, item 1",
+   "m": "60,03%",
+   "b": "MVA",
+   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 15, item 1 (inclui as alterações até a Resolução SEFA 1.245/2025)"
+  },
+  {
+   "p": "8540",
+   "c": "09.002.00",
+   "d": "Lâmpadas eletrônicas",
+   "f": "RICMS-PR, Anexo IX, art. 103, item 2",
+   "m": "102,31%",
+   "b": "MVA",
+   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 15, item 2 (inclui as alterações até a Resolução SEFA 1.245/2025)"
+  },
+  {
+   "p": "85041000",
+   "c": "09.003.00",
+   "d": "Reatores para lâmpadas ou tubos de descargas",
+   "f": "RICMS-PR, Anexo IX, art. 103, item 3",
+   "m": "53,13%",
+   "b": "MVA",
+   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 15, item 3 (inclui as alterações até a Resolução SEFA 1.245/2025)"
+  },
+  {
+   "p": "853650",
+   "c": "09.004.00",
+   "d": "“Starter”",
+   "f": "RICMS-PR, Anexo IX, art. 103, item 4",
+   "m": "102,31%",
+   "b": "MVA",
+   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 15, item 4 (inclui as alterações até a Resolução SEFA 1.245/2025)"
+  },
+  {
+   "p": "85395200",
+   "c": "09.005.00",
+   "d": "Lâmpadas de LED (diodos emissores de luz)",
+   "f": "RICMS-PR, Anexo IX, art. 103, item 5",
+   "m": "63,67%",
+   "b": "MVA",
+   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 15, item 5 (inclui as alterações até a Resolução SEFA 1.245/2025)"
+  },
+  {
    "p": "84231000",
    "c": "21.108.00",
    "d": "Balanças de uso doméstico 187/2010 e 151/2013)",
@@ -3554,6 +2996,24 @@
    "m": "89%",
    "b": "MVA",
    "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 19, item 3 (inclui as alterações até a Resolução SEFA 1.245/2025)"
+  },
+  {
+   "p": "85414111",
+   "c": "21.117.00",
+   "d": "Diodos emissores de luz (LED), exceto diodos “laser”",
+   "f": "RICMS-PR, Anexo IX, art. 107, item 17",
+   "m": "30%",
+   "b": "MVA",
+   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 17, item 17 (inclui as alterações até a Resolução SEFA 1.245/2025)"
+  },
+  {
+   "p": "85414121",
+   "c": "21.117.00",
+   "d": "Diodos emissores de luz (LED), exceto diodos “laser”",
+   "f": "RICMS-PR, Anexo IX, art. 107, item 17",
+   "m": "30%",
+   "b": "MVA",
+   "bf": "Resolução SEFA 571/2019 (texto consolidado da Sefa-PR), art. 17, item 17 (inclui as alterações até a Resolução SEFA 1.245/2025)"
   },
   {
    "p": "33030010",
