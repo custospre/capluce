@@ -1,0 +1,1186 @@
+{
+ "uf": "RS",
+ "nome": "Rio Grande do Sul",
+ "versao": "2026-11-21",
+ "extraido_em": "2026-11-21",
+ "aviso": "PACOTE MUITO PARCIAL do Rio Grande do Sul. O site oficial da legislação (legislacao.sefaz.rs.gov.br) não pôde ser aberto (certificado de segurança não confiável neste computador), então o Apêndice II do RICMS-RS NÃO foi lido por inteiro. Entraram apenas dois segmentos, de dois PDFs oficiais da Receita Estadual do RS: item XXII (perfumaria, higiene pessoal e cosméticos, mini RICMS de 08/05/2026, com a MVA interna e as MVA interestaduais de 12% e 4%) e item VI (produtos farmacêuticos, mini RICMS de 29/12/2025, sem MVA). Só entraram itens com CEST e NCM que batem com a lista nacional (Convênio ICMS 142/2018). A AUSÊNCIA de um produto neste pacote NÃO significa que ele não tenha ST no RS: a maior parte da lista falta. Tudo pendente de validação do tributarista: use para perguntar ao contador, não para afirmar.",
+ "fontes": [
+  "Mini RICMS PCH (https://atendimento.receita.rs.gov.br/upload/arquivos/202605/11091939-mini-ricms-pch-v08052026.pdf)",
+  "Mini RICMS produtos farmacêuticos (https://atendimento.receita.rs.gov.br/upload/arquivos/202512/29143552-mini-ricms-produtos-farmaceuticos-v29122025.pdf)"
+ ],
+ "aliquotas": [],
+ "st": [
+  {
+   "p": "12119090",
+   "c": "20.001.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Henna (embalagens de conteúdo inferior ou igual a 200 g)",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 1 (mini RICMS PCH de 08/05/2026)",
+   "m": "80,05%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 80,05% (alíquota de 12%) e 96,42% (alíquota de 4%)"
+  },
+  {
+   "p": "27121000",
+   "c": "20.002.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Vaselina",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 2 (mini RICMS PCH de 08/05/2026)",
+   "m": "130,40%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 130,40% (alíquota de 12%) e 151,35% (alíquota de 4%)"
+  },
+  {
+   "p": "28142000",
+   "c": "20.003.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Amoníaco em solução aquosa (amônia)",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 3 (mini RICMS PCH de 08/05/2026)",
+   "m": "53,60%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 53,60% (alíquota de 12%) e 67,56% (alíquota de 4%)"
+  },
+  {
+   "p": "28470000",
+   "c": "20.004.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Peróxido de hidrogênio, em embalagens de conteúdo inferior ou igual a 500 ml",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 4 (mini RICMS PCH de 08/05/2026)",
+   "m": "71,39%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 71,39% (alíquota de 12%) e 86,97% (alíquota de 4%)"
+  },
+  {
+   "p": "30067000",
+   "c": "20.005.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Lubrificação íntima",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 5 (mini RICMS PCH de 08/05/2026)",
+   "m": "74,95%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 74,95% (alíquota de 12%) e 90,85% (alíquota de 4%)"
+  },
+  {
+   "p": "3301",
+   "c": "20.006.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Óleos essenciais (desterpenados ou não), incluídos os chamados \"concretos\" ou \"absolutos\"; resinóides; oleorresinas de extração; soluções concentradas",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 6 (mini RICMS PCH de 08/05/2026)",
+   "m": "94,79%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 94,79% (alíquota de 12%) e 112,50% (alíquota de 4%)"
+  },
+  {
+   "p": "33030010",
+   "c": "20.007.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ou por maceração; subprodutos terpênicos residuais da desterpenação dos óleos essenciais; águas destiladas aromáticas e soluções aquosas de óleos esse",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "111,10%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 111,10% (alíquota de 12%) e 130,29% (alíquota de 4%)"
+  },
+  {
+   "p": "33030020",
+   "c": "20.008.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Águas-de-colônia",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 8 (mini RICMS PCH de 08/05/2026)",
+   "m": "88,75%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 88,75% (alíquota de 12%) e 105,91% (alíquota de 4%)"
+  },
+  {
+   "p": "33041000",
+   "c": "20.009.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Produtos de maquilagem para os lábios",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 9 (mini RICMS PCH de 08/05/2026)",
+   "m": "77,14%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 77,14% (alíquota de 12%) e 93,24% (alíquota de 4%)"
+  },
+  {
+   "p": "33042010",
+   "c": "20.010.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Sombra, delineador, lápis para sobrancelhas e rímel",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 10 (mini RICMS PCH de 08/05/2026)",
+   "m": "83,33%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 83,33% (alíquota de 12%) e 100,00% (alíquota de 4%)"
+  },
+  {
+   "p": "33042090",
+   "c": "20.011.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Outros produtos de maquilagem para os olhos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 11 (mini RICMS PCH de 08/05/2026)",
+   "m": "96,13%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 96,13% (alíquota de 12%) e 113,96% (alíquota de 4%)"
+  },
+  {
+   "p": "33043000",
+   "c": "20.012.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Preparações para manicuros e pedicuros, incluindo removedores de esmalte à base de acetona",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 12 (mini RICMS PCH de 08/05/2026)",
+   "m": "92,96%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 92,96% (alíquota de 12%) e 110,50% (alíquota de 4%)"
+  },
+  {
+   "p": "33049100",
+   "c": "20.013.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Pós, incluídos os compactos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 13 (mini RICMS PCH de 08/05/2026)",
+   "m": "88,17%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 88,17% (alíquota de 12%) e 105,28% (alíquota de 4%)"
+  },
+  {
+   "p": "33049910",
+   "c": "20.014.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Cremes de beleza, cremes nutritivos e loções tônicas",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 14 (mini RICMS PCH de 08/05/2026)",
+   "m": "75,80%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 75,80% (alíquota de 12%) e 91,78% (alíquota de 4%)"
+  },
+  {
+   "p": "33049990",
+   "c": "20.015.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Outros produtos de beleza ou de maquilagem preparados e preparações para conservação ou cuidados da pele, exceto as preparações solares e antissolares",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 15 (mini RICMS PCH de 08/05/2026)",
+   "m": "62,76%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 62,76% (alíquota de 12%) e 77,56% (alíquota de 4%)"
+  },
+  {
+   "p": "33049990",
+   "c": "20.016.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Preparações solares e antissolares NOTA - Este número não se aplica às operações originárias do Estado do RJ.",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 16 (mini RICMS PCH de 08/05/2026)",
+   "m": "62,76%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 62,76% (alíquota de 12%) e 77,56% (alíquota de 4%)"
+  },
+  {
+   "p": "33051000",
+   "c": "20.017.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Xampus para o cabelo",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 17 (mini RICMS PCH de 08/05/2026)",
+   "m": "72,42%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 72,42% (alíquota de 12%) e 88,09% (alíquota de 4%)"
+  },
+  {
+   "p": "33052000",
+   "c": "20.018.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Preparações para ondulação ou alisamento, permanentes, dos cabelos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 18 (mini RICMS PCH de 08/05/2026)",
+   "m": "98,19%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 98,19% (alíquota de 12%) e 116,21% (alíquota de 4%)"
+  },
+  {
+   "p": "33053000",
+   "c": "20.019.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Laquês para o cabelo",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 19 (mini RICMS PCH de 08/05/2026)",
+   "m": "81,18%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 81,18% (alíquota de 12%) e 97,65% (alíquota de 4%)"
+  },
+  {
+   "p": "33059000",
+   "c": "20.020.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Outras preparações capilares, incluindo máscaras e finalizadores",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 20 (mini RICMS PCH de 08/05/2026)",
+   "m": "84,91%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 84,91% (alíquota de 12%) e 101,72% (alíquota de 4%)"
+  },
+  {
+   "p": "33059000",
+   "c": "20.021.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Condicionadores",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 21 (mini RICMS PCH de 08/05/2026)",
+   "m": "84,91%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 84,91% (alíquota de 12%) e 101,72% (alíquota de 4%)"
+  },
+  {
+   "p": "33059000",
+   "c": "20.022.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Tintura para o cabelo",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 22 (mini RICMS PCH de 08/05/2026)",
+   "m": "64,89%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 64,89% (alíquota de 12%) e 79,88% (alíquota de 4%)"
+  },
+  {
+   "p": "33061000",
+   "c": "20.023.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Dentifrícios NOTA - Este número não se aplica às operações originárias do Estado do RJ.",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 23 (mini RICMS PCH de 08/05/2026)",
+   "m": "57,14%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 57,14% (alíquota de 12%) e 71,43% (alíquota de 4%)"
+  },
+  {
+   "p": "33062000",
+   "c": "20.024.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Fios utilizados para limpar os espaços interdentais (fios dentais)",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 24 (mini RICMS PCH de 08/05/2026)",
+   "m": "78,68%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 78,68% (alíquota de 12%) e 94,92% (alíquota de 4%)"
+  },
+  {
+   "p": "33069000",
+   "c": "20.025.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Outras preparações para higiene bucal ou dentária",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 25 (mini RICMS PCH de 08/05/2026)",
+   "m": "64,56%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 64,56% (alíquota de 12%) e 79,52% (alíquota de 4%)"
+  },
+  {
+   "p": "33071000",
+   "c": "20.026.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Preparações para barbear (antes, durante ou após)",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 26 (mini RICMS PCH de 08/05/2026)",
+   "m": "103,66%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 103,66% (alíquota de 12%) e 122,17% (alíquota de 4%)"
+  },
+  {
+   "p": "33072010",
+   "c": "20.027.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Desodorantes (desodorizantes) corporais líquidos, exceto os",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 27 (mini RICMS PCH de 08/05/2026)",
+   "m": "65,12%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 65,12% (alíquota de 12%) e 80,13% (alíquota de 4%)"
+  },
+  {
+   "p": "33072010",
+   "c": "20.028.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: classificados no CEST 20.027.01 28 Antiperspirantes líquidos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "65,12%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 65,12% (alíquota de 12%) e 80,13% (alíquota de 4%)"
+  },
+  {
+   "p": "33072090",
+   "c": "20.029.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Outros desodorantes (desodorizantes) corporais, exceto os classificados no CEST 20.029.01",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 29 (mini RICMS PCH de 08/05/2026)",
+   "m": "92,78%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 92,78% (alíquota de 12%) e 110,31% (alíquota de 4%)"
+  },
+  {
+   "p": "33072090",
+   "c": "20.030.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Outros antiperspirantes",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 30 (mini RICMS PCH de 08/05/2026)",
+   "m": "92,78%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 92,78% (alíquota de 12%) e 110,31% (alíquota de 4%)"
+  },
+  {
+   "p": "33073000",
+   "c": "20.031.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Sais perfumados e outras preparações para banhos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 31 (mini RICMS PCH de 08/05/2026)",
+   "m": "52,15%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 52,15% (alíquota de 12%) e 65,98% (alíquota de 4%)"
+  },
+  {
+   "p": "33079000",
+   "c": "20.032.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Outros produtos de perfumaria preparados",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 32 (mini RICMS PCH de 08/05/2026)",
+   "m": "94,32%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 94,32% (alíquota de 12%) e 111,99% (alíquota de 4%)"
+  },
+  {
+   "p": "33079000",
+   "c": "20.032.01",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Outros produtos de toucador preparados",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 33 (mini RICMS PCH de 08/05/2026)",
+   "m": "94,32%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 94,32% (alíquota de 12%) e 111,99% (alíquota de 4%)"
+  },
+  {
+   "p": "33079000",
+   "c": "20.033.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Soluções para lentes de contato ou para olhos artificiais",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 34 (mini RICMS PCH de 08/05/2026)",
+   "m": "59,64%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 59,64% (alíquota de 12%) e 74,15% (alíquota de 4%)"
+  },
+  {
+   "p": "34011190",
+   "c": "20.034.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Sabões de toucador em barras, pedaços ou figuras moldados, exceto CEST 20.034.01 NOTA - Este número não se",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 35 (mini RICMS PCH de 08/05/2026)",
+   "m": "51,21%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 51,21% (alíquota de 12%) e 64,96% (alíquota de 4%)"
+  },
+  {
+   "p": "34011900",
+   "c": "20.035.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: aplica às operações originárias do Estado do RJ. 36 Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "59,83%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 59,83% (alíquota de 12%) e 74,36% (alíquota de 4%)"
+  },
+  {
+   "p": "34012010",
+   "c": "20.036.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Sabões de toucador sob outras formas NOTA - Este número não se aplica às operações originárias do Estado do RJ.",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 37 (mini RICMS PCH de 08/05/2026)",
+   "m": "62,55%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 62,55% (alíquota de 12%) e 77,33% (alíquota de 4%)"
+  },
+  {
+   "p": "34013000",
+   "c": "20.037.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Produtos e preparações orgânicos tensoativos para lavagem da pele, na forma de líquido ou de creme, acondicionados para venda a retalho, mesmo contend",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 38 (mini RICMS PCH de 08/05/2026)",
+   "m": "70,60%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 70,60% (alíquota de 12%) e 86,11% (alíquota de 4%)"
+  },
+  {
+   "p": "40149010",
+   "c": "20.038.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Bolsa para gelo ou para água quente",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 39 (mini RICMS PCH de 08/05/2026)",
+   "m": "70,73%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 70,73% (alíquota de 12%) e 86,25% (alíquota de 4%)"
+  },
+  {
+   "p": "40149090",
+   "c": "20.039.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Chupetas e bicos para mamadeiras e para chupetas, de borracha",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 40 (mini RICMS PCH de 08/05/2026)",
+   "m": "73,69%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 73,69% (alíquota de 12%) e 89,48% (alíquota de 4%)"
+  },
+  {
+   "p": "48181000",
+   "c": "20.042.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Malas e maletas de toucador 4202.1 20.041.00 90,88 90,88 108,23 42 Papel higiênico - folha simples NOTA - Este número não se aplica às operações origi",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 41 (mini RICMS PCH de 08/05/2026)",
+   "m": "55,12%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 55,12% (alíquota de 12%) e 69,22% (alíquota de 4%)"
+  },
+  {
+   "p": "48181000",
+   "c": "20.043.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Papel higiênico - folha dupla e tripla NOTA - Este número não se aplica às operações originárias do Estado do RJ.",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 43 (mini RICMS PCH de 08/05/2026)",
+   "m": "55,68%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 55,68% (alíquota de 12%) e 69,83% (alíquota de 4%)"
+  },
+  {
+   "p": "48182000",
+   "c": "20.044.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Lenços (incluídos os de maquilagem) e toalhas de mão",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 44 (mini RICMS PCH de 08/05/2026)",
+   "m": "80,44%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 80,44% (alíquota de 12%) e 96,84% (alíquota de 4%)"
+  },
+  {
+   "p": "48182000",
+   "c": "20.045.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Papel toalha de uso institucional do tipo comercializado em rolos igual ou superior a 80 metros e do tipo",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 45 (mini RICMS PCH de 08/05/2026)",
+   "m": "55,12%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 55,12% (alíquota de 12%) e 69,22% (alíquota de 4%)"
+  },
+  {
+   "p": "48183000",
+   "c": "20.046.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: comercializado em folhas intercaladas 46 Toalhas e guardanapos de mesa",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "81,40%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 81,40% (alíquota de 12%) e 97,89% (alíquota de 4%)"
+  },
+  {
+   "p": "48189090",
+   "c": "20.047.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Toalhas de cozinha (papel toalha de uso doméstico)",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 47 (mini RICMS PCH de 08/05/2026)",
+   "m": "65,20%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 65,20% (alíquota de 12%) e 80,22% (alíquota de 4%)"
+  },
+  {
+   "p": "96190000",
+   "c": "20.048.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Fraldas, exceto os descritos no CEST 20.048.01",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 48 (mini RICMS PCH de 08/05/2026)",
+   "m": "42,83%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 42,83% (alíquota de 12%) e 55,81% (alíquota de 4%)"
+  },
+  {
+   "p": "96190000",
+   "c": "20.049.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Tampões higiênicos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 49 (mini RICMS PCH de 08/05/2026)",
+   "m": "78,74%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 78,74% (alíquota de 12%) e 94,99% (alíquota de 4%)"
+  },
+  {
+   "p": "96190000",
+   "c": "20.050.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Absorventes higiênicos externos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 50 (mini RICMS PCH de 08/05/2026)",
+   "m": "80,82%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 80,82% (alíquota de 12%) e 97,26% (alíquota de 4%)"
+  },
+  {
+   "p": "56012190",
+   "c": "20.051.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Hastes flexíveis (uso não medicinal)",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 51 (mini RICMS PCH de 08/05/2026)",
+   "m": "99,09%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 99,09% (alíquota de 12%) e 117,19% (alíquota de 4%)"
+  },
+  {
+   "p": "56039290",
+   "c": "20.052.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Sutiã descartável, assemelhados e papel para depilação",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 52 (mini RICMS PCH de 08/05/2026)",
+   "m": "104,66%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 104,66% (alíquota de 12%) e 123,27% (alíquota de 4%)"
+  },
+  {
+   "p": "82032090",
+   "c": "20.053.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Pinças para sobrancelhas",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 53 (mini RICMS PCH de 08/05/2026)",
+   "m": "90,40%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 90,40% (alíquota de 12%) e 107,71% (alíquota de 4%)"
+  },
+  {
+   "p": "82141000",
+   "c": "20.054.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Espátulas (artigos de cutelaria)",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 54 (mini RICMS PCH de 08/05/2026)",
+   "m": "86,88%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 86,88% (alíquota de 12%) e 103,87% (alíquota de 4%)"
+  },
+  {
+   "p": "82142000",
+   "c": "20.055.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Utensílios e sortidos de utensílios de manicuros ou de",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 55 (mini RICMS PCH de 08/05/2026)",
+   "m": "82,76%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 82,76% (alíquota de 12%) e 99,37% (alíquota de 4%)"
+  },
+  {
+   "p": "90251990",
+   "c": "20.056.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: pedicuros (incluídas as limas para unhas) 56 Termômetros, inclusive o digital 9025.11.10",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "91,17%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 91,17% (alíquota de 12%) e 108,55% (alíquota de 4%)"
+  },
+  {
+   "p": "96032100",
+   "c": "20.058.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Escovas e pincéis de barba, escovas para cabelos, para cílios ou para unhas e outras escovas de toucador de pessoas, incluídas as que sejam partes de ",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 57 (mini RICMS PCH de 08/05/2026)",
+   "m": "74,78%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 74,78% (alíquota de 12%) e 90,67% (alíquota de 4%)"
+  },
+  {
+   "p": "96033000",
+   "c": "20.059.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Pincéis para aplicação de produtos cosméticos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 59 (mini RICMS PCH de 08/05/2026)",
+   "m": "89,24%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 89,24% (alíquota de 12%) e 106,44% (alíquota de 4%)"
+  },
+  {
+   "p": "96050000",
+   "c": "20.060.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Sortidos de viagem, para toucador de pessoas para costura ou para",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 60 (mini RICMS PCH de 08/05/2026)",
+   "m": "77,23%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 77,23% (alíquota de 12%) e 93,34% (alíquota de 4%)"
+  },
+  {
+   "p": "9615",
+   "c": "20.061.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: limpeza de calçado ou de roupas 61 Pentes, travessas para cabelo e artigos semelhantes; grampos (alfinetes) para cabelo; pinças (pinceguiches), ondula",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "101,82%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 101,82% (alíquota de 12%) e 120,17% (alíquota de 4%)"
+  },
+  {
+   "p": "96162000",
+   "c": "20.062.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 62 (mini RICMS PCH de 08/05/2026)",
+   "m": "95,90%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 95,90% (alíquota de 12%) e 113,71% (alíquota de 4%)"
+  },
+  {
+   "p": "33072010",
+   "c": "20.027.01",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Loções e óleos desodorantes hidratantes líquidos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 64 (mini RICMS PCH de 08/05/2026)",
+   "m": "65,12%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 65,12% (alíquota de 12%) e 80,13% (alíquota de 4%)"
+  },
+  {
+   "p": "33072090",
+   "c": "20.029.01",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Outras loções e óleos desodorantes hidratantes líquidos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 65 (mini RICMS PCH de 08/05/2026)",
+   "m": "92,78%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 92,78% (alíquota de 12%) e 110,31% (alíquota de 4%)"
+  },
+  {
+   "p": "96190000",
+   "c": "20.048.01",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Revogado pelo Decreto 54.775, de 26/08/19. (DOE 27/08/19) - Efeitos a partir de 01/09/19. 67 Fraldas de fibras têxteis",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 66 (mini RICMS PCH de 08/05/2026)",
+   "m": "42,83%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 42,83% (alíquota de 12%) e 55,81% (alíquota de 4%)"
+  },
+  {
+   "p": "34011190",
+   "c": "20.034.01",
+   "d": "Perfumaria, higiene pessoal e cosméticos: Lenços umedecidos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº 68 (mini RICMS PCH de 08/05/2026)",
+   "m": "59,83%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 59,83% (alíquota de 12%) e 74,36% (alíquota de 4%)"
+  },
+  {
+   "p": "33030010",
+   "c": "28.001.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: (Redação dada ao número 63 pelo art. 1º (Alteração 6046) do Decreto 56.785, de 21/12/22. (DOE 22/12/22) - Efeitos a partir de 22/12/22 - Convs. ICMS 1",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "62,43%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 90,58% (alíquota de 12%) e 107,91% (alíquota de 4%)"
+  },
+  {
+   "p": "33030020",
+   "c": "28.002.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: b) águas-de-colônia",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "65,82%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 94,56% (alíquota de 12%) e 112,24% (alíquota de 4%)"
+  },
+  {
+   "p": "33041000",
+   "c": "28.003.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ITEM MERCADORIA CLASSIFICAÇÃO NA NBM/SH-NCM CÓDIGO ESPECIFICADOR DA SUBSTITUIÇÃO TRIBUTÁRIA - CEST MARGEM DE VALOR AGREGADO (%) OPERAÇÃO INTERNA OPERA",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "46,40%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 71,77% (alíquota de 12%) e 87,39% (alíquota de 4%)"
+  },
+  {
+   "p": "33042010",
+   "c": "28.004.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: d) sombra, delineador, lápis para sobrancelhas e rímel",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "48,77%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 74,55% (alíquota de 12%) e 90,42% (alíquota de 4%)"
+  },
+  {
+   "p": "33042090",
+   "c": "28.005.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: e) outros produtos de maquiagem para os olhos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "61,30%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 89,25% (alíquota de 12%) e 106,46% (alíquota de 4%)"
+  },
+  {
+   "p": "33043000",
+   "c": "28.006.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: f) preparações para manicuros e pedicuros",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "37,98%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 61,89% (alíquota de 12%) e 76,61% (alíquota de 4%)"
+  },
+  {
+   "p": "33049100",
+   "c": "28.007.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: g) pós para maquiagem, incluindo os compactos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "50,00%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 76,00% (alíquota de 12%) e 92,00% (alíquota de 4%)"
+  },
+  {
+   "p": "33049910",
+   "c": "28.008.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: h) cremes de beleza, cremes nutritivos e loções tônicas",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "45,38%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 70,57% (alíquota de 12%) e 86,08% (alíquota de 4%)"
+  },
+  {
+   "p": "33049990",
+   "c": "28.009.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ITEM MERCADORIA CLASSIFICAÇÃO NA NBM/SH-NCM CÓDIGO ESPECIFICADOR DA SUBSTITUIÇÃO TRIBUTÁRIA - CEST MARGEM DE VALOR AGREGADO (%) OPERAÇÃO INTERNA OPERA",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "46,40%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 71,77% (alíquota de 12%) e 87,39% (alíquota de 4%)"
+  },
+  {
+   "p": "33051000",
+   "c": "28.011.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: j) xampus para o cabelo",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "54,42%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 81,18% (alíquota de 12%) e 97,65% (alíquota de 4%)"
+  },
+  {
+   "p": "33052000",
+   "c": "28.012.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: k) preparações para ondulação ou alisamento, permanentes, dos cabelos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "35,51%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 58,99% (alíquota de 12%) e 73,45% (alíquota de 4%)"
+  },
+  {
+   "p": "33059000",
+   "c": "28.013.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: l) outras preparações capilares",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "55,86%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 82,87% (alíquota de 12%) e 99,50% (alíquota de 4%)"
+  },
+  {
+   "p": "33071000",
+   "c": "28.015.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ITEM MERCADORIA CLASSIFICAÇÃO NA NBM/SH-NCM CÓDIGO ESPECIFICADOR DA SUBSTITUIÇÃO TRIBUTÁRIA - CEST MARGEM DE VALOR AGREGADO (%) OPERAÇÃO INTERNA OPERA",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "55,96%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 82,99% (alíquota de 12%) e 99,62% (alíquota de 4%)"
+  },
+  {
+   "p": "33072010",
+   "c": "28.016.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: n) desodorantes (desodorizantes) corporais líquidos, exceto os classificados no CEST 28.016.01",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "63,87%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 92,27% (alíquota de 12%) e 109,75% (alíquota de 4%)"
+  },
+  {
+   "p": "33072090",
+   "c": "28.017.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: o) outros desodorantes (desodorizantes) corporais, exceto os classificados no CEST 28.017.01",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "53,49%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 80,09% (alíquota de 12%) e 96,46% (alíquota de 4%)"
+  },
+  {
+   "p": "33079000",
+   "c": "28.018.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: p) outros produtos de perfumaria ou de toucador preparados",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "47,53%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 73,10% (alíquota de 12%) e 88,83% (alíquota de 4%)"
+  },
+  {
+   "p": "33079000",
+   "c": "28.019.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ITEM MERCADORIA CLASSIFICAÇÃO NA NBM/SH-NCM CÓDIGO ESPECIFICADOR DA SUBSTITUIÇÃO TRIBUTÁRIA - CEST MARGEM DE VALOR AGREGADO (%) OPERAÇÃO INTERNA OPERA",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "47,53%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 73,10% (alíquota de 12%) e 88,83% (alíquota de 4%)"
+  },
+  {
+   "p": "34011190",
+   "c": "28.020.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: r) sabões de toucador, em barras, pedaços ou figuras moldadas, exceto CEST 28.020.01",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "47,40%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 56,27% (alíquota de 12%) e 70,48% (alíquota de 4%)"
+  },
+  {
+   "p": "34011900",
+   "c": "28.021.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: s) outros sabões, produtos e preparações orgânicos tensoativos, inclusive papel, pastas (ouates), feltros e falsos tecidos, impregnados, revestidos ou",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "51,70%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 60,83% (alíquota de 12%) e 75,46% (alíquota de 4%)"
+  },
+  {
+   "p": "34012010",
+   "c": "28.022.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ITEM MERCADORIA CLASSIFICAÇÃO NA NBM/SH-NCM CÓDIGO ESPECIFICADOR DA SUBSTITUIÇÃO TRIBUTÁRIA - CEST MARGEM DE VALOR AGREGADO (%) OPERAÇÃO INTERNA OPERA",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "41,30%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 49,81% (alíquota de 12%) e 63,43% (alíquota de 4%)"
+  },
+  {
+   "p": "34013000",
+   "c": "28.023.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: u) produtos e preparações orgânicos tensoativos para lavagem da pele, em forma de líquido ou de creme, acondicionados para venda a retalho, mesmo cont",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "46,20%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 55,00% (alíquota de 12%) e 69,09% (alíquota de 4%)"
+  },
+  {
+   "p": "48182000",
+   "c": "28.024.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: v) lenços de papel, incluindo os de desmaquiar",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "41,00%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 49,49% (alíquota de 12%) e 63,08% (alíquota de 4%)"
+  },
+  {
+   "p": "82141000",
+   "c": "28.025.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: w) apontadores de lápis para maquiagem",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "41,30%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 49,81% (alíquota de 12%) e 63,43% (alíquota de 4%)"
+  },
+  {
+   "p": "82142000",
+   "c": "28.026.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: x) utensílios e sortidos de utensílios de manicuros ou",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "16,50%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 23,51% (alíquota de 12%) e 34,74% (alíquota de 4%)"
+  },
+  {
+   "p": "96032900",
+   "c": "28.027.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ITEM MERCADORIA CLASSIFICAÇÃO NA NBM/SH-NCM CÓDIGO ESPECIFICADOR DA SUBSTITUIÇÃO TRIBUTÁRIA - CEST MARGEM DE VALOR AGREGADO (%) OPERAÇÃO INTERNA OPERA",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "16,40%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 23,41% (alíquota de 12%) e 34,63% (alíquota de 4%)"
+  },
+  {
+   "p": "96033000",
+   "c": "28.028.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: z) pincéis para aplicação de produtos cosméticos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "41,20%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 49,70% (alíquota de 12%) e 63,31% (alíquota de 4%)"
+  },
+  {
+   "p": "96161000",
+   "c": "28.029.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: aa) vaporizadores de toucador, suas armações e cabeças de armações",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "48,00%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 56,91% (alíquota de 12%) e 71,18% (alíquota de 4%)"
+  },
+  {
+   "p": "96162000",
+   "c": "28.030.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ab) borlas ou esponjas para pós ou para aplicação de",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "39,40%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 47,79% (alíquota de 12%) e 61,23% (alíquota de 4%)"
+  },
+  {
+   "p": "33049990",
+   "c": "28.010.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ITEM MERCADORIA CLASSIFICAÇÃO NA NBM/SH-NCM CÓDIGO ESPECIFICADOR DA SUBSTITUIÇÃO TRIBUTÁRIA - CEST MARGEM DE VALOR AGREGADO (%) OPERAÇÃO INTERNA OPERA",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "46,40%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 71,77% (alíquota de 12%) e 87,39% (alíquota de 4%)"
+  },
+  {
+   "p": "33059000",
+   "c": "28.014.00",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ad) tintura para o cabelo",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "55,86%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 82,87% (alíquota de 12%) e 99,50% (alíquota de 4%)"
+  },
+  {
+   "p": "34011190",
+   "c": "28.020.01",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ae) lenços umedecidos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "51,70%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 60,83% (alíquota de 12%) e 75,46% (alíquota de 4%)"
+  },
+  {
+   "p": "33072010",
+   "c": "28.016.01",
+   "d": "Perfumaria, higiene pessoal e cosméticos: af) loções e óleos desodorantes hidratantes líquidos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "63,87%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 92,27% (alíquota de 12%) e 109,75% (alíquota de 4%)"
+  },
+  {
+   "p": "33072010",
+   "c": "28.016.02",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ag) antiperspirantes líquidos",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "63,87%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 92,27% (alíquota de 12%) e 109,75% (alíquota de 4%)"
+  },
+  {
+   "p": "33072090",
+   "c": "28.017.01",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ITEM MERCADORIA CLASSIFICAÇÃO NA NBM/SH-NCM CÓDIGO ESPECIFICADOR DA SUBSTITUIÇÃO TRIBUTÁRIA - CEST MARGEM DE VALOR AGREGADO (%) OPERAÇÃO INTERNA OPERA",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "53,49%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 80,09% (alíquota de 12%) e 96,46% (alíquota de 4%)"
+  },
+  {
+   "p": "33072090",
+   "c": "28.017.02",
+   "d": "Perfumaria, higiene pessoal e cosméticos: ai) outros antiperspirantes",
+   "f": "RICMS-RS, Apêndice II, Seção III, item XXII, nº ? (mini RICMS PCH de 08/05/2026)",
+   "m": "53,49%",
+   "b": "MVA",
+   "bf": "MVA da operação interna; nas interestaduais, 80,09% (alíquota de 12%) e 96,46% (alíquota de 4%)"
+  },
+  {
+   "p": "3004",
+   "c": "13.001.00",
+   "d": "Produtos farmacêuticos: Medicamentos de referência - positiva, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.001.01",
+   "d": "Produtos farmacêuticos: Medicamentos de referência - negativa, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.001.02",
+   "d": "Produtos farmacêuticos: Medicamentos de referência - neutra, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.002.00",
+   "d": "Produtos farmacêuticos: Medicamentos genérico - positiva, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.002.01",
+   "d": "Produtos farmacêuticos: Medicamentos genérico - negativa, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.002.02",
+   "d": "Produtos farmacêuticos: Medicamentos genérico - neutra, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.003.00",
+   "d": "Produtos farmacêuticos: Medicamentos similar - positiva, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.003.01",
+   "d": "Produtos farmacêuticos: Medicamentos similar - negativa, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.003.02",
+   "d": "Produtos farmacêuticos: Medicamentos similar - neutra, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.004.00",
+   "d": "Produtos farmacêuticos: Outros tipos de medicamentos - positiva, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.004.01",
+   "d": "Produtos farmacêuticos: Outros tipos de medicamentos - negativa, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3004",
+   "c": "13.004.02",
+   "d": "Produtos farmacêuticos: Outros tipos de medicamentos - neutra, exceto para uso veterinário",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.00",
+   "d": "Produtos farmacêuticos: Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 29.37 ou de espermicida",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.01",
+   "d": "Produtos farmacêuticos: Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 29.37 ou de espermicida",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "2936",
+   "c": "13.006.00",
+   "d": "Produtos farmacêuticos: Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como ",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "300630",
+   "c": "13.007.00",
+   "d": "Produtos farmacêuticos: Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "300630",
+   "c": "13.007.01",
+   "d": "Produtos farmacêuticos: Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3002",
+   "c": "13.008.00",
+   "d": "Produtos farmacêuticos: Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, ",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3002",
+   "c": "13.008.01",
+   "d": "Produtos farmacêuticos: Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, ",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3002",
+   "c": "13.009.00",
+   "d": "Produtos farmacêuticos: Vacinas e produtos semelhantes, exceto para uso veterinário - positiva;",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3002",
+   "c": "13.009.01",
+   "d": "Produtos farmacêuticos: Vacinas e produtos semelhantes, exceto para uso veterinário - negativa;",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "40141000",
+   "c": "13.013.00",
+   "d": "Produtos farmacêuticos: Preservativo – neutra",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "901831",
+   "c": "13.014.00",
+   "d": "Produtos farmacêuticos: Seringas, mesmo com agulhas - neutra",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "90189099",
+   "c": "13.016.00",
+   "d": "Produtos farmacêuticos: Contraceptivos (dispositivos intrauterinos - DIU) - neutra",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "30051010",
+   "c": "13.010.00",
+   "d": "Produtos farmacêuticos: Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias ",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "30051010",
+   "c": "13.010.01",
+   "d": "Produtos farmacêuticos: Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias ",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "3005",
+   "c": "13.011.00",
+   "d": "Produtos farmacêuticos: Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para u",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.02",
+   "d": "Produtos farmacêuticos: Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de e",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.03",
+   "d": "Produtos farmacêuticos: Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de e",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.04",
+   "d": "Produtos farmacêuticos: Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de es",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.05",
+   "d": "Produtos farmacêuticos: Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de es",
+   "f": "RICMS-RS, Apêndice II, item VI (mini RICMS produtos farmacêuticos de 29/12/2025)",
+   "m": "",
+   "b": "",
+   "bf": "MVA não incluída: a base de cálculo dos produtos farmacêuticos está no art. 105 do Livro III do RICMS-RS"
+  }
+ ],
+ "listas": [],
+ "beneficios": []
+}
