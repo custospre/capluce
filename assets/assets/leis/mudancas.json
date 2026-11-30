@@ -1,5 +1,35 @@
 {
- "verificadoEm": "2026-11-23",
- "pendentes": [],
+ "verificadoEm": "2026-11-30",
+ "pendentes": [
+  {
+   "id": "lc224",
+   "nome": "Majoração da presunção (LC 224/2025)",
+   "alterados": [
+    "4"
+   ],
+   "novos": [],
+   "removidos": []
+  },
+  {
+   "id": "lc101",
+   "nome": "Responsabilidade Fiscal (LC 101/2000)",
+   "alterados": [
+    "17"
+   ],
+   "novos": [],
+   "removidos": []
+  },
+  {
+   "id": "l8069",
+   "nome": "ECA: incentivo fiscal (Lei 8.069) (Lei 8.069/1990)",
+   "alterados": [
+    "54",
+    "56",
+    "57"
+   ],
+   "novos": [],
+   "removidos": []
+  }
+ ],
  "entradas": []
 }
