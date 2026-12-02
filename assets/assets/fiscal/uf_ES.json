@@ -1,0 +1,3516 @@
+{
+ "uf": "ES",
+ "nome": "Espírito Santo",
+ "versao": "2026-12-02",
+ "extraido_em": "2026-12-02",
+ "aviso": "Extração CAUTELOSA do Anexo Único da Portaria SEFAZ-ES 16-R/2019 (relação de produtos e MVA da substituição tributária), texto ATUALIZADO publicado no site de legislação da Sefaz-ES, com as alterações até a Portaria 081-R/2026. Ficou só a redação vigente de cada subitem (as redações anteriores impressas no mesmo texto foram descartadas) e saíram os itens revogados, inclusive os itens inteiros XIX (autopeças, revogado pela Portaria 13-R/2022) e XXV (sorvetes, revogado pela Portaria 081-R/2026, efeitos a partir de 01/11/2026). Entraram só itens com CEST da lista nacional (Convênio ICMS 142/2018) e NCM compatível. A MVA mostrada é a MVA ORIGINAL (operação interna); a MVA ajustada (4%, 7% ou 12%) está na tabela. MVA em branco quer dizer que ela não foi lida com segurança (preço sugerido, PMPF, MVA por grupo ou com condição): confira na fonte. Sem alíquotas, listas e benefícios do ES. Tudo pendente de validação do tributarista: use para perguntar ao contador, não para afirmar.",
+ "fontes": [
+  "Portaria SEFAZ-ES 16-R/2019, Anexo Único, texto atualizado (https://www3.sefaz.es.gov.br/legislacao/doc/PORTARIAS/2019/Port16-R%20-%20ATUALIZADA.htm), alterações até a Portaria 081-R/2026 (DOE de 02/10/2026)"
+ ],
+ "aliquotas": [],
+ "st": [
+  {
+   "p": "2402",
+   "c": "04.001.00",
+   "d": "Derivados do fumo: Charutos, cigarrilhas e cigarros, de tabaco ou dos seus sucedâneos",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item I, subitem 1",
+   "m": "50,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "24031",
+   "c": "04.002.00",
+   "d": "Derivados do fumo: Tabaco para fumar, mesmo contendo sucedâneos de tabaco em qualquer proporção",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item I, subitem 2",
+   "m": "50,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22011000",
+   "c": "03.024.00",
+   "d": "Bebidas frias: Água mineral em embalagens retornáveis com capacidade igual ou superior a 10 (dez) e inferior a 20 (vinte) litros",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 3",
+   "m": "100,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22011000",
+   "c": "03.025.00",
+   "d": "Bebidas frias: Água mineral em embalagens retornáveis com capacidade igual ou superior a 20 (vinte) litros",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 4",
+   "m": "100,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22011000",
+   "c": "03.003.00",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 6",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22019000",
+   "c": "03.003.00",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 6",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22011000",
+   "c": "03.003.01",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 6.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22019000",
+   "c": "03.003.01",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 6.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22011000",
+   "c": "03.005.00",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22019000",
+   "c": "03.005.00",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22011000",
+   "c": "03.005.01",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22019000",
+   "c": "03.005.01",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22011000",
+   "c": "03.005.02",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7.2",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22019000",
+   "c": "03.005.02",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7.2",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22011000",
+   "c": "03.005.03",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7.3",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22019000",
+   "c": "03.005.03",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7.3",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22011000",
+   "c": "03.005.04",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7.4",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22019000",
+   "c": "03.005.04",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7.4",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22011000",
+   "c": "03.005.05",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7.5",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22019000",
+   "c": "03.005.05",
+   "d": "Bebidas frias: Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 7.5",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2201",
+   "c": "03.006.00",
+   "d": "Bebidas frias: Outras águas minerais, gasosa ou não, ou potável, naturais; exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 8",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22021000",
+   "c": "03.007.00",
+   "d": "Bebidas frias: Água aromatizada artificialmente, exceto os refrescos e refrigerantes.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 8.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029900",
+   "c": "03.008.00",
+   "d": "Bebidas frias: Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e Refrigerantes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 9",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22021000",
+   "c": "03.010.00",
+   "d": "Bebidas frias: Refrigerante em vidro descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 10",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029900",
+   "c": "03.010.00",
+   "d": "Bebidas frias: Refrigerante em vidro descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 10",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22021000",
+   "c": "03.010.01",
+   "d": "Bebidas frias: Refrigerante em embalagem pet",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 10.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029900",
+   "c": "03.010.01",
+   "d": "Bebidas frias: Refrigerante em embalagem pet",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 10.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22021000",
+   "c": "03.010.02",
+   "d": "Bebidas frias: Refrigerante em lata",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 10.2",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029900",
+   "c": "03.010.02",
+   "d": "Bebidas frias: Refrigerante em lata",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 10.2",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22021000",
+   "c": "03.011.00",
+   "d": "Bebidas frias: Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 11",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029900",
+   "c": "03.011.00",
+   "d": "Bebidas frias: Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 11",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "21069010",
+   "c": "03.012.00",
+   "d": "Bebidas frias: Xarope ou extrato concentrado destinados ao preparo de refrigerante em máquina “pré-mix” ou “post-mix”, exceto o classificado no CEST 03.012.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 13",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "21069010",
+   "c": "03.012.01",
+   "d": "Bebidas frias: Cápsula de refrigerante",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 13.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "210690",
+   "c": "03.013.00",
+   "d": "Bebidas frias: Bebidas energéticas em lata",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 14",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029900",
+   "c": "03.013.00",
+   "d": "Bebidas frias: Bebidas energéticas em lata",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 14",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "210690",
+   "c": "03.013.01",
+   "d": "Bebidas frias: Bebidas energéticas em embalagem PET",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 14.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029900",
+   "c": "03.013.01",
+   "d": "Bebidas frias: Bebidas energéticas em embalagem PET",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 14.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "210690",
+   "c": "03.013.02",
+   "d": "Bebidas frias: Bebidas energéticas em vidro",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 14.2",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029900",
+   "c": "03.013.02",
+   "d": "Bebidas frias: Bebidas energéticas em vidro",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 14.2",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "210690",
+   "c": "03.015.00",
+   "d": "Bebidas frias: Bebidas hidroeletrolíticas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 16",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029900",
+   "c": "03.015.00",
+   "d": "Bebidas frias: Bebidas hidroeletrolíticas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 16",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029100",
+   "c": "03.022.00",
+   "d": "Bebidas frias: Cerveja sem álcool em garrafa de vidro retornável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 18",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029100",
+   "c": "03.022.01",
+   "d": "Bebidas frias: Cerveja sem álcool em garrafa de vidro descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 18.1",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029100",
+   "c": "03.022.02",
+   "d": "Bebidas frias: Cerveja sem álcool em garrafa de alumínio",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 18.2",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029100",
+   "c": "03.022.03",
+   "d": "Bebidas frias: Cerveja sem álcool em lata",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 18.3",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029100",
+   "c": "03.022.04",
+   "d": "Bebidas frias: Cerveja sem álcool em barril",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 18.4",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029100",
+   "c": "03.022.05",
+   "d": "Bebidas frias: Cerveja sem álcool em embalagem PET",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 18.5",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22029100",
+   "c": "03.022.06",
+   "d": "Bebidas frias: Cerveja sem álcool em outras embalagens",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 18.6",
+   "m": "140,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22030000",
+   "c": "03.021.00",
+   "d": "Bebidas frias: Cerveja em garrafa de vidro retornável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 19",
+   "m": "76,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22030000",
+   "c": "03.021.00",
+   "d": "Bebidas frias: Cerveja artesanal - Certificada pela Portaria 69-R/2020.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 19.1",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22030000",
+   "c": "03.021.01",
+   "d": "Bebidas frias: Cerveja em garrafa de vidro descartável",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 19.2",
+   "m": "76,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22030000",
+   "c": "03.021.02",
+   "d": "Bebidas frias: Cerveja em garrafa de alumínio",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 19.3",
+   "m": "76,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22030000",
+   "c": "03.021.03",
+   "d": "Bebidas frias: Cerveja em lata",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 19.4",
+   "m": "76,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22030000",
+   "c": "03.021.04",
+   "d": "Bebidas frias: Cerveja em barril",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 19.5",
+   "m": "76,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22030000",
+   "c": "03.021.05",
+   "d": "Bebidas frias: Cerveja em embalagem PET",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 19.6",
+   "m": "76,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22030000",
+   "c": "03.021.06",
+   "d": "Bebidas frias: Cerveja em outras embalagens",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 19.7",
+   "m": "76,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22030000",
+   "c": "03.023.00",
+   "d": "Bebidas frias: Chope",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 20",
+   "m": "76,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22030000",
+   "c": "03.023.00",
+   "d": "Bebidas frias: Chope artesanal - Certificado pela Portaria 69-R/2020.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item II, subitem 20.1",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "220720",
+   "c": "02.004.00",
+   "d": "Bebidas quentes: Cachaça e aguardentes artesanal – certificada pela Portaria 32-R/2021",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 4.1",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22084000",
+   "c": "02.004.00",
+   "d": "Bebidas quentes: Cachaça e aguardentes artesanal – certificada pela Portaria 32-R/2021",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 4.1",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2205",
+   "c": "02.005.00",
+   "d": "Bebidas quentes: Catuaba e similares",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 5",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22060090",
+   "c": "02.005.00",
+   "d": "Bebidas quentes: Catuaba e similares",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 5",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22089000",
+   "c": "02.005.00",
+   "d": "Bebidas quentes: Catuaba e similares",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 5",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22082000",
+   "c": "02.006.00",
+   "d": "Bebidas quentes: Conhaque, brandy e similares",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 6",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22060090",
+   "c": "02.007.00",
+   "d": "Bebidas quentes: Cooler",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 7",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22089000",
+   "c": "02.007.00",
+   "d": "Bebidas quentes: Cooler",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 7",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22085000",
+   "c": "02.008.00",
+   "d": "Bebidas quentes: Gim (gin) e genebra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 8",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22085000",
+   "c": "02.008.00",
+   "d": "Bebidas quentes: Gim artesanal – certificado pela Portaria 32-R/2021",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 8.1",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2205",
+   "c": "02.009.00",
+   "d": "Bebidas quentes: Jurubeba e similares",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 9",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22060090",
+   "c": "02.009.00",
+   "d": "Bebidas quentes: Jurubeba e similares",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 9",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22089000",
+   "c": "02.009.00",
+   "d": "Bebidas quentes: Jurubeba e similares",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 9",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22087000",
+   "c": "02.010.00",
+   "d": "Bebidas quentes: Licores e similares",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 10",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22082000",
+   "c": "02.011.00",
+   "d": "Bebidas quentes: Pisco",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 11",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22084000",
+   "c": "02.012.00",
+   "d": "Bebidas quentes: Rum",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 12",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22060090",
+   "c": "02.013.00",
+   "d": "Bebidas quentes: Saquê (sake)",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 13",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22089000",
+   "c": "02.014.00",
+   "d": "Bebidas quentes: Steinhaeger",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 14",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22089000",
+   "c": "02.015.00",
+   "d": "Bebidas quentes: Tequila",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 15",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "220830",
+   "c": "02.016.00",
+   "d": "Bebidas quentes: Uísque",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 16",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "220830",
+   "c": "02.016.00",
+   "d": "Bebidas quentes: Uísque artesanal – certificado pela Portaria 32-R/2021",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 16.1",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2205",
+   "c": "02.017.00",
+   "d": "Bebidas quentes: Vermute e similares",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 17",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22086000",
+   "c": "02.018.00",
+   "d": "Bebidas quentes: Vodka",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 18",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22089000",
+   "c": "02.019.00",
+   "d": "Bebidas quentes: Derivados de vodka",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 19",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22089000",
+   "c": "02.020.00",
+   "d": "Bebidas quentes: Arak",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 20",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22082000",
+   "c": "02.021.00",
+   "d": "Bebidas quentes: Aguardente vínica / grappa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 21",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22060010",
+   "c": "02.022.00",
+   "d": "Bebidas quentes: Sidra e similares",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 22",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2205",
+   "c": "02.023.00",
+   "d": "Bebidas quentes: Sangrias e coquetéis",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 23",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22060090",
+   "c": "02.023.00",
+   "d": "Bebidas quentes: Sangrias e coquetéis",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 23",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "22089000",
+   "c": "02.023.00",
+   "d": "Bebidas quentes: Sangrias e coquetéis",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 23",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2205",
+   "c": "02.999.00",
+   "d": "Bebidas quentes: Outras bebidas alcoólicas não especificadas nos itens anteriores",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 24",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2206",
+   "c": "02.999.00",
+   "d": "Bebidas quentes: Outras bebidas alcoólicas não especificadas nos itens anteriores",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 24",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2207",
+   "c": "02.999.00",
+   "d": "Bebidas quentes: Outras bebidas alcoólicas não especificadas nos itens anteriores",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 24",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2208",
+   "c": "02.999.00",
+   "d": "Bebidas quentes: Outras bebidas alcoólicas não especificadas nos itens anteriores",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 24",
+   "m": "123,87%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2204",
+   "c": "02.024.00",
+   "d": "Bebidas quentes: Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool; mostos de uvas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item III, subitem 26",
+   "m": "43,03%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "2523",
+   "c": "05.001.00",
+   "d": "Cimento: Cimento de qualquer espécie, exceto o branco",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item IV, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "0901",
+   "c": "17.096.00",
+   "d": "Café torrado ou moído: Café torrado e moído, em embalagens de conteúdo inferior ou igual a 2 kg, exceto os classificados nos CEST 17.096.04 e 17.096.05",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item V, subitem 1",
+   "m": "29,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "0901",
+   "c": "17.096.01",
+   "d": "Café torrado ou moído: Café torrado e moído, em embalagens de conteúdo superior a 2 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item V, subitem 2",
+   "m": "29,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "0901",
+   "c": "17.096.02",
+   "d": "Café torrado ou moído: Café torrado em grãos, em embalagens de conteúdo inferior ou igual a 2 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item V, subitem 3",
+   "m": "29,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "0901",
+   "c": "17.096.03",
+   "d": "Café torrado ou moído: Café torrado em grãos, em embalagens de conteúdo superior a 2 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item V, subitem 4",
+   "m": "29,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19023000",
+   "c": "17.047.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Massas alimentícias tipo instantânea, exceto as descritas no CEST 17047.01.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 1",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19023000",
+   "c": "17.047.01",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Massas alimentícias tipo instantânea, derivadas de farinha de trigo.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 2",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "1902",
+   "c": "17.048.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Massas alimentícias, cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, exceto as descritas nos CEST 17.047.00 e 17.048.01 e 17.048.02",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 3",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19022000",
+   "c": "17.048.02",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Massas alimentícias recheadas (mesmo cozidas ou preparadas de outro modo)",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 4",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19021",
+   "c": "17.049.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 5",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19021",
+   "c": "17.049.01",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 6",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19021100",
+   "c": "17.049.02",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 7",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19021900",
+   "c": "17.049.03",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Outras massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 8",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19021900",
+   "c": "17.049.04",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Outras massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas do trigo",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 9",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19021900",
+   "c": "17.049.05",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Outras massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 10",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19021100",
+   "c": "17.049.06",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas de farinha de trigo",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 11",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19021100",
+   "c": "17.049.07",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas do trigo",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 12",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "190520",
+   "c": "17.050.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Pães industrializados, inclusive de especiarias, exceto panetones e bolo de forma",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 15",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19052090",
+   "c": "17.051.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Bolo de forma, inclusive de especiarias",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 16",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19052010",
+   "c": "17.052.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Panetones",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 17",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19053100",
+   "c": "17.053.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Biscoitos e bolachas derivados de farinha de trigo (exceto dos tipos \"cream cracker\", \"água e sal\", \"maisena\", \"maria\" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independenteme",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 18",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19053100",
+   "c": "17.053.01",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Biscoitos e bolachas derivados de farinha de trigo dos tipos “maisena” e “maria” e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, exce",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 19",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19053100",
+   "c": "17.053.02",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Biscoitos e bolachas derivados de farinha de trigo dos tipos “cream cracker” e “água e sal” de consumo popular",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 20",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19053100",
+   "c": "17.054.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Biscoitos e bolachas não derivados de farinha de trigo; (exceto dos tipos \"cream cracker\", \"água e sal\", \"maisena\" e \"maria\" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independ",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 21",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19053100",
+   "c": "17.054.01",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Biscoitos e bolachas não derivados de farinha de trigo dos tipos \"maisena\" e \"maria\" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial, ",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 22",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19053100",
+   "c": "17.054.02",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Biscoitos e bolachas não derivados de farinha de trigo dos tipos \"cream cracker\" e \"água e sal\" de consumo popular",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 23",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19059020",
+   "c": "17.056.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Biscoitos e bolachas derivados de farinha de trigo dos tipos “cream cracker” e “água e sal”",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 24",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19059020",
+   "c": "17.056.01",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Biscoitos e bolachas não derivados de farinha de trigo dos tipos “cream cracker” e “água e sal”",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 25",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19059020",
+   "c": "17.056.02",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Outras bolachas, exceto casquinhas para sorvete e os biscoitos e bolachas relacionados nos CEST 17.056.00 e 17.056.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 26",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19053200",
+   "c": "17.057.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: “Waffles” e “wafers” - sem cobertura",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 27",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19053200",
+   "c": "17.058.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: “Waffles” e “wafers”- com cobertura",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 28",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19054000",
+   "c": "17.059.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Torradas, pão torrado e produtos semelhantes torrados",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 29",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19059010",
+   "c": "17.060.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Outros pães de forma",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 30",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19059090",
+   "c": "17.062.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Outros pães, exceto o classificado no CEST 17.062.03",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 31",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19059090",
+   "c": "17.062.01",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Outros bolos industrializados e produtos de panificação não especificados anteriormente, incluindo as pizzas; exceto os classificados nos CEST 17.062.02 e 17.062.03",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 32",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "1905902",
+   "c": "17.062.02",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Casquinhas para sorvete",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 33",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "1905909",
+   "c": "17.062.02",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Casquinhas para sorvete",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 33",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19051000",
+   "c": "17.063.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Pão denominado knackebrot",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 34",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "190590",
+   "c": "17.064.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Demais pães industrializados",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 35",
+   "m": "37,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19041000",
+   "c": "17.030.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Produtos à base de cereais, obtidos por expansão ou torrefação",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 36",
+   "m": "60,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19049000",
+   "c": "17.030.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: Produtos à base de cereais, obtidos por expansão ou torrefação",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 36",
+   "m": "60,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19059090",
+   "c": "17.031.00",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: salgadinhos diversos, exceto os classificados no CEST 17.031.01 e 17.031.02",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 37",
+   "m": "60,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19059090",
+   "c": "17.031.01",
+   "d": "Biscoito, pães industrializados e massas de qualquer espécie: salgadinhos diversos, derivados de farinha de trigo",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VI, subitem 38",
+   "m": "60,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "15079011",
+   "c": "17.065.00",
+   "d": "Óleos comestíveis e azeites: Óleo de soja refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 15 mililitros",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VII, subitem 1",
+   "m": "28,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "1509",
+   "c": "17.067.00",
+   "d": "Óleos comestíveis e azeites: Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 20 mililitros",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VII, subitem 2",
+   "m": "28,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "1509",
+   "c": "17.067.01",
+   "d": "Óleos comestíveis e azeites: Azeites de oliva, em recipientes com capacidade igual ou superior a 2 litros e inferior ou igual a 5 litros",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VII, subitem 3",
+   "m": "28,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17011",
+   "c": "17.099.00",
+   "d": "Açúcar de cana: Açúcar refinado, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 1",
+   "m": "10,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019900",
+   "c": "17.099.00",
+   "d": "Açúcar de cana: Açúcar refinado, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 1",
+   "m": "10,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17011",
+   "c": "17.099.01",
+   "d": "Açúcar de cana: Açúcar refinado, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 2",
+   "m": "10,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019900",
+   "c": "17.099.01",
+   "d": "Açúcar de cana: Açúcar refinado, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 2",
+   "m": "10,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17011",
+   "c": "17.099.02",
+   "d": "Açúcar de cana: Açúcar refinado, em embalagens de conteúdo superior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 3",
+   "m": "10,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019900",
+   "c": "17.099.02",
+   "d": "Açúcar de cana: Açúcar refinado, em embalagens de conteúdo superior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 3",
+   "m": "10,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019100",
+   "c": "17.100.00",
+   "d": "Açúcar de cana: Açúcar refinado adicionado de aromatizante ou de corante em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 4",
+   "m": "10,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019100",
+   "c": "17.100.01",
+   "d": "Açúcar de cana: Açúcar refinado adicionado de aromatizante ou de corante em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 5",
+   "m": "10,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019100",
+   "c": "17.100.02",
+   "d": "Açúcar de cana: Açúcar refinado adicionado de aromatizante ou de corante em embalagens de conteúdo superior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 6",
+   "m": "10,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17011",
+   "c": "17.101.00",
+   "d": "Açúcar de cana: Açúcar cristal, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 7",
+   "m": "15,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019900",
+   "c": "17.101.00",
+   "d": "Açúcar de cana: Açúcar cristal, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 7",
+   "m": "15,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17011",
+   "c": "17.101.01",
+   "d": "Açúcar de cana: Açúcar cristal, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 8",
+   "m": "15,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019900",
+   "c": "17.101.01",
+   "d": "Açúcar de cana: Açúcar cristal, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 8",
+   "m": "15,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17011",
+   "c": "17.101.02",
+   "d": "Açúcar de cana: Açúcar cristal, em embalagens de conteúdo superior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 9",
+   "m": "15,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019900",
+   "c": "17.101.02",
+   "d": "Açúcar de cana: Açúcar cristal, em embalagens de conteúdo superior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 9",
+   "m": "15,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019100",
+   "c": "17.102.00",
+   "d": "Açúcar de cana: Açúcar cristal adicionado de aromatizante ou de corante, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 10",
+   "m": "15,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019100",
+   "c": "17.102.01",
+   "d": "Açúcar de cana: Açúcar cristal adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 11",
+   "m": "15,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019100",
+   "c": "17.102.02",
+   "d": "Açúcar de cana: Açúcar cristal adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 12",
+   "m": "15,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17011",
+   "c": "17.103.00",
+   "d": "Açúcar de cana: Outros tipos de açúcar, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 13",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019900",
+   "c": "17.103.00",
+   "d": "Açúcar de cana: Outros tipos de açúcar, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 13",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17011",
+   "c": "17.103.01",
+   "d": "Açúcar de cana: Outros tipos de açúcar, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 14",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019900",
+   "c": "17.103.01",
+   "d": "Açúcar de cana: Outros tipos de açúcar, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 14",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17011",
+   "c": "17.103.02",
+   "d": "Açúcar de cana: Outros tipos de açúcar, em embalagens de conteúdo superior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 15",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019900",
+   "c": "17.103.02",
+   "d": "Açúcar de cana: Outros tipos de açúcar, em embalagens de conteúdo superior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 15",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019100",
+   "c": "17.104.00",
+   "d": "Açúcar de cana: Outros tipos de açúcar adicionado de aromatizante ou de corante, em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 16",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019100",
+   "c": "17.104.01",
+   "d": "Açúcar de cana: Outros tipos de açúcar adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 17",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "17019100",
+   "c": "17.104.02",
+   "d": "Açúcar de cana: Outros tipos de açúcar adicionado de aromatizante ou de corante, em embalagens de conteúdo superior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 18",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "1702",
+   "c": "17.105.00",
+   "d": "Açúcar de cana: Outros açúcares em embalagens de conteúdo inferior ou igual a 2 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo inferior ou igual a 10 g",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 19",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "1702",
+   "c": "17.105.01",
+   "d": "Açúcar de cana: Outros açúcares, em embalagens de conteúdo superior a 2 kg e inferior ou igual a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 20",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "1702",
+   "c": "17.105.02",
+   "d": "Açúcar de cana: Outros açúcares, em embalagens de conteúdo superior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item VIII, subitem 21",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "3003",
+   "c": "13.001.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos de referência, exceto para uso veterinário - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.001.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos de referência, exceto para uso veterinário - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.001.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos de referência, exceto para uso veterinário - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.001.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos de referência, exceto para uso veterinário - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.001.02",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos de referência, exceto para uso veterinário - lista neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.001.02",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos de referência, exceto para uso veterinário - lista neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.002.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos genéricos, exceto para uso veterinário - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 4",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.002.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos genéricos, exceto para uso veterinário - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 4",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.002.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos genéricos, exceto para uso veterinário - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 5",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.002.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos genéricos, exceto para uso veterinário - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 5",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.002.02",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos genéricos, exceto para uso veterinário - lista neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 6",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.002.02",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos genéricos, exceto para uso veterinário - lista neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 6",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.003.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos similares, exceto para uso veterinário - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 7",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.003.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos similares, exceto para uso veterinário - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 7",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.003.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos similares, exceto para uso veterinário - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 8",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.003.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos similares, exceto para uso veterinário - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 8",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.003.02",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos similares, exceto para uso veterinário - lista neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 9",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.003.02",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Medicamentos similares, exceto para uso veterinário - lista neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 9",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.004.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Outros tipos de medicamentos, exceto para uso veterinário - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 10",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.004.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Outros tipos de medicamentos, exceto para uso veterinário - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 10",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.004.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Outros tipos de medicamentos, exceto para uso veterinário - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 11",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.004.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Outros tipos de medicamentos, exceto para uso veterinário - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 11",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3003",
+   "c": "13.004.02",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Outros tipos de medicamentos, exceto para uso veterinário - lista neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 12",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3004",
+   "c": "13.004.02",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Outros tipos de medicamentos, exceto para uso veterinário - lista neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 12",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas - positiva.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 13",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos do código NCM/SH 29.37 ou de espermicidas - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 14",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.02",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – positiva.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 15",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.03",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – negativa.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 16",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.04",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – positiva.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 17",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "30066000",
+   "c": "13.005.05",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas – negativa.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 18",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "2936",
+   "c": "13.006.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como os seus derivados utilizados principalmente como vitaminas, misturados ou não entre si, mesmo em quaisquer soluções - lista neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 19",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "300630",
+   "c": "13.007.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 20",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "300630",
+   "c": "13.007.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 21",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3002",
+   "c": "13.008.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 22",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3002",
+   "c": "13.008.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 23",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3002",
+   "c": "13.009.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Vacinas e produtos semelhantes, exceto para uso veterinário - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 24",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3002",
+   "c": "13.009.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Vacinas e produtos semelhantes, exceto para uso veterinário - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 25",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "30051010",
+   "c": "13.010.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - lista positiva",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 26",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "30051010",
+   "c": "13.010.01",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - lista negativa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 27",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3005",
+   "c": "13.011.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas - lista neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 28",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "40151200",
+   "c": "13.012.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Luvas cirúrgicas e luvas de procedimento – neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 29",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "40151900",
+   "c": "13.012.00",
+   "d": "Medicamentos e produtos farmacêuticos para uso humano: Luvas cirúrgicas e luvas de procedimento – neutra",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item X, subitem 29",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "33061000",
+   "c": "20.023.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Dentifrícios",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "33062000",
+   "c": "20.024.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Fios utilizados para limpar os espaços interdentais ou fios dentais",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "33069000",
+   "c": "20.025.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Outras preparações para higiene bucal ou dentária",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "40149090",
+   "c": "20.039.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Chupetas e bicos para mamadeiras e para chupetas, de borracha",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 4",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "39249000",
+   "c": "20.040.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Chupetas e bicos para mamadeiras e para chupetas, de silicone",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 5",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "39269040",
+   "c": "20.040.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Chupetas e bicos para mamadeiras e para chupetas, de silicone",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 5",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "96190000",
+   "c": "20.048.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Fraldas, exceto as descritas no CEST 20.048.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 6",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "96190000",
+   "c": "20.048.01",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Fraldas de fibras têxteis",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 7",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "96190000",
+   "c": "20.049.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Tampões higiênicos",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 8",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "96190000",
+   "c": "20.050.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Absorventes higiênicos externos",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 9",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "56012190",
+   "c": "20.051.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Hastes flexíveis (uso não medicinal)",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 10",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "96032100",
+   "c": "20.058.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Escovas de dentes, incluídas as escovas para dentaduras",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 11",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "39233090",
+   "c": "20.063.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Mamadeiras",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 12",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "39241000",
+   "c": "20.063.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Mamadeiras",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 12",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "39249000",
+   "c": "20.063.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Mamadeiras",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 12",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "40149090",
+   "c": "20.063.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Mamadeiras",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 12",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7013",
+   "c": "20.063.00",
+   "d": "Produtos de perfumaria e de higiene pessoal e cosméticos: Mamadeiras",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XI, subitem 12",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "40111000",
+   "c": "16.001.00",
+   "d": "Pneumáticos, câmaras de ar e protetores de borracha: Pneus novos, dos tipos utilizados em automóveis de passageiros (incluídos os veículos de uso misto - camionetas e os automóveis de corrida)",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XII, subitem 1",
+   "m": "42,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "4011",
+   "c": "16.002.00",
+   "d": "Pneumáticos, câmaras de ar e protetores de borracha: Pneus novos, dos tipos utilizados em caminhões (inclusive para os fora-de-estrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pá-carregadeira",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XII, subitem 2",
+   "m": "32,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "40114000",
+   "c": "16.003.00",
+   "d": "Pneumáticos, câmaras de ar e protetores de borracha: Pneus novos para motocicletas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XII, subitem 3",
+   "m": "60,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "4011",
+   "c": "16.004.00",
+   "d": "Pneumáticos, câmaras de ar e protetores de borracha: Outros tipos de pneus novos, exceto os itens classificados no CEST 16.005.00",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XII, subitem 4",
+   "m": "45,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "401290",
+   "c": "16.007.00",
+   "d": "Pneumáticos, câmaras de ar e protetores de borracha: Protetores de borracha, exceto os itens classificados no CEST 16.007.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XII, subitem 5",
+   "m": "45,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "4013",
+   "c": "16.008.00",
+   "d": "Pneumáticos, câmaras de ar e protetores de borracha: Câmaras de ar de borracha, exceto os itens classificados no CEST 16.009.00",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XII, subitem 6",
+   "m": "45,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "3208",
+   "c": "24.001.00",
+   "d": "Tintas e vernizes: Tintas e vernizes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIII, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3209",
+   "c": "24.001.00",
+   "d": "Tintas e vernizes: Tintas e vernizes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIII, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "321000",
+   "c": "24.001.00",
+   "d": "Tintas e vernizes: Tintas e vernizes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIII, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "2821",
+   "c": "24.002.00",
+   "d": "Tintas e vernizes: Xadrez e pós assemelhados, em embalagem de conteúdo inferior ou igual a 1 kg, exceto pigmentos à base de dióxido de titânio classificados no código 3206.11.10",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIII, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "32041700",
+   "c": "24.002.00",
+   "d": "Tintas e vernizes: Xadrez e pós assemelhados, em embalagem de conteúdo inferior ou igual a 1 kg, exceto pigmentos à base de dióxido de titânio classificados no código 3206.11.10",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIII, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3206",
+   "c": "24.002.00",
+   "d": "Tintas e vernizes: Xadrez e pós assemelhados, em embalagem de conteúdo inferior ou igual a 1 kg, exceto pigmentos à base de dióxido de titânio classificados no código 3206.11.10",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIII, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "2821",
+   "c": "24.002.01",
+   "d": "Tintas e vernizes: Xadrez e pós assemelhados, em embalagem de conteúdo superior a 1 kg, exceto pigmentos à base de dióxido de titânio classificados no código NCM 3206.11.10",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIII, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "32041700",
+   "c": "24.002.01",
+   "d": "Tintas e vernizes: Xadrez e pós assemelhados, em embalagem de conteúdo superior a 1 kg, exceto pigmentos à base de dióxido de titânio classificados no código NCM 3206.11.10",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIII, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3206",
+   "c": "24.002.01",
+   "d": "Tintas e vernizes: Xadrez e pós assemelhados, em embalagem de conteúdo superior a 1 kg, exceto pigmentos à base de dióxido de titânio classificados no código NCM 3206.11.10",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIII, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87021000",
+   "c": "25.001.00",
+   "d": "Veículos automotores: Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, unicamente com motor de pistão, de ignição por compressão (diesel ou semidiesel), com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87024090",
+   "c": "25.002.00",
+   "d": "Veículos automotores: Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, unicamente com motor elétrico para propulsão, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87032100",
+   "c": "25.003.00",
+   "d": "Veículos automotores: Automóveis unicamente com motor de pistão alternativo de ignição por centelha, de cilindrada não superior a 1000 cm³",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87032210",
+   "c": "25.004.00",
+   "d": "Veículos automotores: Automóveis unicamente com motor de pistão alternativo de ignição por centelha, de cilindrada superior a 1000 cm³, mas não superior a 1500 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 4",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87032290",
+   "c": "25.005.00",
+   "d": "Veículos automotores: Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha, de cilindrada superior a 1000 cm³, mas não superior a 1500 cm³, exceto carro celular",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 5",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87032310",
+   "c": "25.006.00",
+   "d": "Veículos automotores: Automóveis unicamente com motor de pistão alternativo de ignição por centelha, de cilindrada superior a 1500 cm³, mas não superior a 3000 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular, carro funerário e au",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 6",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87032390",
+   "c": "25.007.00",
+   "d": "Veículos automotores: Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha, de cilindrada superior a 1500 cm³, mas não superior a 3000 cm³, exceto carro celular, carro funerário e automóveis de corrida",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 7",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87032410",
+   "c": "25.008.00",
+   "d": "Veículos automotores: Automóveis unicamente com motor de pistão alternativo de ignição por centelha, de cilindrada superior a 3000 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular, carro funerário e automóveis de corrida",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 8",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87032490",
+   "c": "25.009.00",
+   "d": "Veículos automotores: Outros automóveis unicamente com motor de pistão alternativo de ignição por centelha, de cilindrada superior a 3000 cm³, exceto carro celular, carro funerário e automóveis de corrida",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 9",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87033210",
+   "c": "25.010.00",
+   "d": "Veículos automotores: Automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 1500 cm³, mas não superior a 2500 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto ambulância, carro celular e carro funerário",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 10",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87033290",
+   "c": "25.011.00",
+   "d": "Veículos automotores: Outros automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 1500 cm³, mas não superior a 2500 cm³, exceto ambulância, carro celular e carro funerário",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 11",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87033310",
+   "c": "25.012.00",
+   "d": "Veículos automotores: Automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 2500 cm³, com capacidade de transporte de pessoas sentadas inferior ou igual a 6, incluído o condutor, exceto carro celular e carro funerário",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 12",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87033390",
+   "c": "25.013.00",
+   "d": "Veículos automotores: Outros automóveis unicamente com motor diesel ou semidiesel, de cilindrada superior a 2500 cm³, exceto carro celular e carro funerário",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 13",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87042110",
+   "c": "25.014.00",
+   "d": "Veículos automotores: Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, chassis com motor diesel ou semidiesel e cabina, exceto caminhão de peso em carga máxima superior a 3,9 toneladas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 14",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87042120",
+   "c": "25.015.00",
+   "d": "Veículos automotores: Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor diesel ou semidiesel, com caixa basculante, exceto caminhão de peso em carga máxima superior a 3,9 toneladas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 15",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87042130",
+   "c": "25.016.00",
+   "d": "Veículos automotores: Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, frigoríficos ou isotérmicos, com motor diesel ou semidiesel, exceto caminhão de peso em carga máxima superior a 3,9 toneladas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 16",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87042190",
+   "c": "25.017.00",
+   "d": "Veículos automotores: Outros veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor diesel ou semidiesel, exceto carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 17",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87043110",
+   "c": "25.018.00",
+   "d": "Veículos automotores: Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor a explosão, chassis e cabina, exceto caminhão de peso em carga máxima superior a 3,9 toneladas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 18",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87043120",
+   "c": "25.019.00",
+   "d": "Veículos automotores: Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor explosão com caixa basculante, exceto caminhão de peso em carga máxima superior a 3,9 toneladas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 19",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87043130",
+   "c": "25.020.00",
+   "d": "Veículos automotores: Veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, frigoríficos ou isotérmicos com motor explosão, exceto caminhão de peso em carga máxima superior a 3,9 toneladas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 20",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87043190",
+   "c": "25.021.00",
+   "d": "Veículos automotores: Outros veículos automóveis para transporte de mercadorias, de peso em carga máxima não superior a 5 toneladas, com motor a explosão, exceto carro-forte para transporte de valores e caminhão de peso em carga máxima superior a 3,9 toneladas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 21",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87022000",
+   "c": "25.022.00",
+   "d": "Veículos automotores: Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com motor de pistão, de ignição por compressão (diesel ou semidiesel) e um motor elétrico, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 ",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 22",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87023000",
+   "c": "25.023.00",
+   "d": "Veículos automotores: Veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com motor de pistão alternativo, de ignição por centelha (faísca) e um motor elétrico, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 23",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87029000",
+   "c": "25.024.00",
+   "d": "Veículos automotores: Outros veículos automóveis para transporte de 10 pessoas ou mais, incluindo o motorista, com volume interno de habitáculo, destinado a passageiros e motorista, superior a 6 m³, mas inferior a 9 m³",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 24",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87034000",
+   "c": "25.025.00",
+   "d": "Veículos automotores: Automóveis equipados para propulsão, simultaneamente, com um motor de pistão alternativo de ignição por centelha e um motor elétrico, exceto os suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, o carro celular e o carro funerário",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 25",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87035000",
+   "c": "25.026.00",
+   "d": "Veículos automotores: Automóveis equipados para propulsão, simultaneamente, com um motor de pistão por compressão (diesel ou semidiesel) e um motor elétrico, exceto os suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 26",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87036000",
+   "c": "25.027.00",
+   "d": "Veículos automotores: Automóveis equipados para propulsão, simultaneamente, com um motor de pistão alternativo de ignição por centelha e um motor elétrico, suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 27",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87037000",
+   "c": "25.028.00",
+   "d": "Veículos automotores: Automóveis equipados para propulsão, simultaneamente, com um motor de pistão por compressão (diesel ou semidiesel) e um motor elétrico, suscetíveis de serem carregados por conexão a uma fonte externa de energia elétrica, exceto o carro celular e o carro funerário",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 28",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87038000",
+   "c": "25.029.00",
+   "d": "Veículos automotores: Outros veículos, equipados unicamente com motor elétrico para propulsão",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 29",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87045100",
+   "c": "25.031.00",
+   "d": "Veículos automotores: Outros veículos para transportes de mercadorias equipados para propulsão, simultaneamente, com motor de pistão de ignição por centelha (faísca) e motor elétrico de peso em carga máxima (bruto) não superior a 5 toneladas, exceto caminhão de peso em carga máxima superior a 3,9 to",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 31",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "87046000",
+   "c": "25.032.00",
+   "d": "Veículos automotores: Outros veículos para transporte de mercadorias, unicamente com motor elétrico para propulsão, exceto veículo de peso em carga máxima superior a 3,9 toneladas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 32",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "8711",
+   "c": "26.001.00",
+   "d": "Veículos automotores: Motocicletas (incluídos os ciclomotores) e outros ciclos equipados com motor auxiliar, mesmo com carro lateral, exceto os classificados no CEST 26.001.01; carros laterais.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XIV, subitem 33",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "82121020",
+   "c": "20.064.00",
+   "d": "Aparelhos e lâminas de barbear: Aparelhos e lâminas de barbear",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XV, subitem 1",
+   "m": "30,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "82122010",
+   "c": "20.064.00",
+   "d": "Aparelhos e lâminas de barbear: Aparelhos e lâminas de barbear",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XV, subitem 1",
+   "m": "30,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "8539",
+   "c": "09.001.00",
+   "d": "Lâmpadas elétricas, diodos e aparelhos de iluminação: Lâmpadas elétricas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVI, subitem 1",
+   "m": "60,03%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "8540",
+   "c": "09.002.00",
+   "d": "Lâmpadas elétricas, diodos e aparelhos de iluminação: Lâmpadas eletrônicas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVI, subitem 2",
+   "m": "102,31%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "85041000",
+   "c": "09.003.00",
+   "d": "Lâmpadas elétricas, diodos e aparelhos de iluminação: Reatores para lâmpadas ou tubos de descargas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVI, subitem 3",
+   "m": "53,13%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "853650",
+   "c": "09.004.00",
+   "d": "Lâmpadas elétricas, diodos e aparelhos de iluminação: “Starter”",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVI, subitem 4",
+   "m": "102,31%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "85395200",
+   "c": "09.005.00",
+   "d": "Lâmpadas elétricas, diodos e aparelhos de iluminação: Lâmpadas de LED (diodos emissores de luz)",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVI, subitem 5",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "2309",
+   "c": "22.001.00",
+   "d": "Rações tipo “pet” para animais domésticos: Ração tipo “pet” para animais domésticos",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVII, subitem 1",
+   "m": "46,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "85171300",
+   "c": "21.053.00",
+   "d": "Aparelhos celulares e cartões inteligentes: Telefones inteligentes (“smartphones”) e para redes celulares, excetos por satélite, os de uso automotivo e os classificados no CEST 21.053.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVIII, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "8517143",
+   "c": "21.053.00",
+   "d": "Aparelhos celulares e cartões inteligentes: Telefones inteligentes (“smartphones”) e para redes celulares, excetos por satélite, os de uso automotivo e os classificados no CEST 21.053.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVIII, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "85171300",
+   "c": "21.053.01",
+   "d": "Aparelhos celulares e cartões inteligentes: Telefones inteligentes (“smartphones”) e para redes celulares portáteis, excetos por satélite",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVIII, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "85171431",
+   "c": "21.053.01",
+   "d": "Aparelhos celulares e cartões inteligentes: Telefones inteligentes (“smartphones”) e para redes celulares portáteis, excetos por satélite",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVIII, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "852352",
+   "c": "21.063.00",
+   "d": "Aparelhos celulares e cartões inteligentes: Cartões inteligentes (\"smartcards\"), exceto o item classificado no CEST 21.064.00",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XVIII, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "28289011",
+   "c": "11.001.00",
+   "d": "Material de limpeza: Água sanitária, branqueador e outros alvejantes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "28289019",
+   "c": "11.001.00",
+   "d": "Material de limpeza: Água sanitária, branqueador e outros alvejantes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "32064100",
+   "c": "11.001.00",
+   "d": "Material de limpeza: Água sanitária, branqueador e outros alvejantes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "34025000",
+   "c": "11.001.00",
+   "d": "Material de limpeza: Água sanitária, branqueador e outros alvejantes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "38089419",
+   "c": "11.001.00",
+   "d": "Material de limpeza: Água sanitária, branqueador e outros alvejantes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "34012090",
+   "c": "11.002.00",
+   "d": "Material de limpeza: Sabões, desinfetantes e sanitizantes, todos em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "38089419",
+   "c": "11.002.00",
+   "d": "Material de limpeza: Sabões, desinfetantes e sanitizantes, todos em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "34012090",
+   "c": "11.003.00",
+   "d": "Material de limpeza: Sabões, desinfetantes e sanitizantes, todos líquidos para lavar roupas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "38089419",
+   "c": "11.003.00",
+   "d": "Material de limpeza: Sabões, desinfetantes e sanitizantes, todos líquidos para lavar roupas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "34025000",
+   "c": "11.004.00",
+   "d": "Material de limpeza: Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 4",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "34025000",
+   "c": "11.005.00",
+   "d": "Material de limpeza: Detergentes líquidos, exceto para lavar roupa",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 5",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "34025000",
+   "c": "11.006.00",
+   "d": "Material de limpeza: Detergente líquido para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XX, subitem 6",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3816001",
+   "c": "10.002.00",
+   "d": "Materiais de construção e congêneres: Argamassas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "38245000",
+   "c": "10.002.00",
+   "d": "Materiais de construção e congêneres: Argamassas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "32149000",
+   "c": "10.003.00",
+   "d": "Materiais de construção e congêneres: Outras argamassas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3916",
+   "c": "10.005.00",
+   "d": "Materiais de construção e congêneres: Revestimentos de PVC e outros plásticos; forro, sancas e afins de PVC, para uso na construção",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3917",
+   "c": "10.006.00",
+   "d": "Materiais de construção e congêneres: Tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos, para uso na construção",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 4",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3918",
+   "c": "10.007.00",
+   "d": "Materiais de construção e congêneres: Revestimento de pavimento de PVC e outros plásticos",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 5",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3919",
+   "c": "10.008.00",
+   "d": "Materiais de construção e congêneres: Chapas, folhas, tiras, fitas, películas e outras formas planas, autoadesivas, de plásticos, mesmo em rolos, para uso na construção",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 6",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3919",
+   "c": "10.009.00",
+   "d": "Materiais de construção e congêneres: Veda rosca, lona plástica para uso na construção, fitas isolantes e afins",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 7",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3920",
+   "c": "10.009.00",
+   "d": "Materiais de construção e congêneres: Veda rosca, lona plástica para uso na construção, fitas isolantes e afins",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 7",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3921",
+   "c": "10.009.00",
+   "d": "Materiais de construção e congêneres: Veda rosca, lona plástica para uso na construção, fitas isolantes e afins",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 7",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3921",
+   "c": "10.010.00",
+   "d": "Materiais de construção e congêneres: Telha de plástico, mesmo reforçada com fibra de vidro",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 8",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3921",
+   "c": "10.011.00",
+   "d": "Materiais de construção e congêneres: Cumeeira de plástico, mesmo reforçada com fibra de vidro",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 9",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3921",
+   "c": "10.012.00",
+   "d": "Materiais de construção e congêneres: Chapas, laminados plásticos em bobina, para uso na construção, exceto os descritos nos CEST 10.010.00 e 10.011.00",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 10",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "6811",
+   "c": "10.024.00",
+   "d": "Materiais de construção e congêneres: Caixas d'água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto. (Protocolo ICMS nº 32/92)",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 11",
+   "m": "30,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "39251000",
+   "c": "10.015.00",
+   "d": "Materiais de construção e congêneres: Caixa d’água, inclusive sua tampa, de plástico, mesmo reforçadas com fibra de vidro (Protocolo ICMS nº 32/92)",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 12",
+   "m": "30,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "392590",
+   "c": "10.016.00",
+   "d": "Materiais de construção e congêneres: Outras telhas, cumeeira e caixa d’água, inclusive sua tampa, de plástico, mesmo reforçadas com fibra de vidro (Protocolo ICMS nº 32/92)",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 13",
+   "m": "30,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "3922",
+   "c": "10.013.00",
+   "d": "Materiais de construção e congêneres: Banheiras, boxes para chuveiros, pias, lavatórios, bidês, sanitários e seus assentos e tampas, caixas de descarga e artigos semelhantes para usos sanitários ou higiênicos, de plásticos",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 14",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "3924",
+   "c": "10.014.00",
+   "d": "Materiais de construção e congêneres: Artefatos de higiene/toucador de plástico, para uso na construção.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 15",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "39252000",
+   "c": "10.018.00",
+   "d": "Materiais de construção e congêneres: Portas, janelas e seus caixilhos, alisares e soleiras",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 16",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "39253000",
+   "c": "10.019.00",
+   "d": "Materiais de construção e congêneres: Postigos, estores (incluídas as venezianas) e artefatos semelhantes e suas partes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 17",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "392690",
+   "c": "10.020.00",
+   "d": "Materiais de construção e congêneres: Outras obras de plástico, para uso na construção",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 18",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "4814",
+   "c": "10.021.00",
+   "d": "Materiais de construção e congêneres: Papel de parede e revestimentos de parede semelhantes; papel para vitrais",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 19",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "6907",
+   "c": "10.030.00",
+   "d": "Materiais de construção e congêneres: Ladrilhos e placas de cerâmica, exclusivamente para pavimentação ou revestimento",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 20",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "6907",
+   "c": "10.030.01",
+   "d": "Materiais de construção e congêneres: Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte, exceto os descritos CEST 10.030.00",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 21",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "6910",
+   "c": "10.031.00",
+   "d": "Materiais de construção e congêneres: Pias, lavatórios, colunas para lavatórios, banheiras, bidês, sanitários, caixas de descarga, mictórios e aparelhos fixos semelhantes para usos sanitários, de cerâmica",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 22",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "69120000",
+   "c": "10.032.00",
+   "d": "Materiais de construção e congêneres: Artefatos de higiene/toucador de cerâmica",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 23",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7003",
+   "c": "10.033.00",
+   "d": "Materiais de construção e congêneres: Vidro vazado ou laminado, em chapas, folhas ou perfis, mesmo com camada absorvente, refletora ou não, mas sem qualquer outro trabalho",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 24",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7004",
+   "c": "10.034.00",
+   "d": "Materiais de construção e congêneres: Vidro estirado ou soprado, em folhas, mesmo com camada absorvente, refletora ou não, mas sem qualquer outro trabalho",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 25",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7005",
+   "c": "10.035.00",
+   "d": "Materiais de construção e congêneres: Vidro flotado e vidro desbastado ou polido em uma ou em ambas as faces, em chapas ou em folhas, mesmo com camada absorvente, refletora ou não, mas sem qualquer outro trabalho",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 26",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "70071900",
+   "c": "10.036.00",
+   "d": "Materiais de construção e congêneres: Vidros temperados",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 27",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "70072900",
+   "c": "10.037.00",
+   "d": "Materiais de construção e congêneres: Vidros laminados",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 28",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7008",
+   "c": "10.038.00",
+   "d": "Materiais de construção e congêneres: Vidros isolantes de paredes múltiplas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 29",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7009",
+   "c": "10.080.00",
+   "d": "Materiais de construção e congêneres: Espelhos de vidro, mesmo emoldurados, exceto os de uso automotivo",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 30",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7016",
+   "c": "10.039.00",
+   "d": "Materiais de construção e congêneres: Blocos, placas, tijolos, ladrilhos, telhas e outros artefatos, de vidro prensado ou moldado, mesmo armado, para uso na construção; cubos, pastilhas e outros artigos semelhantes",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 31",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "72142000",
+   "c": "10.042.00",
+   "d": "Materiais de construção e congêneres: Vergalhões",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 32",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "73089010",
+   "c": "10.041.01",
+   "d": "Materiais de construção e congêneres: Outros vergalhões",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 33",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7213",
+   "c": "10.043.00",
+   "d": "Materiais de construção e congêneres: Outros vergalhões",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 34",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "72142000",
+   "c": "10.040.00",
+   "d": "Materiais de construção e congêneres: Barras próprias para construções, exceto vergalhões",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 35",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "73089010",
+   "c": "10.041.00",
+   "d": "Materiais de construção e congêneres: Outras barras próprias para construções, exceto vergalhões",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 36",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "72171090",
+   "c": "10.044.00",
+   "d": "Materiais de construção e congêneres: Fios de ferro ou aço não ligados, não revestidos, mesmo polidos; cordas, cabos, tranças (entrançados), lingas e artefatos semelhantes, de ferro ou aço, não isolados para usos elétricos",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 37",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7312",
+   "c": "10.044.00",
+   "d": "Materiais de construção e congêneres: Fios de ferro ou aço não ligados, não revestidos, mesmo polidos; cordas, cabos, tranças (entrançados), lingas e artefatos semelhantes, de ferro ou aço, não isolados para usos elétricos",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 37",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "72172010",
+   "c": "10.045.00",
+   "d": "Materiais de construção e congêneres: Outros fios de ferro ou aço, não ligados, galvanizados com um teor de carbono superior ou igual a 0,6%, em peso",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 38",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "72172090",
+   "c": "10.045.01",
+   "d": "Materiais de construção e congêneres: Outros fios de ferro ou aço, não ligados, galvanizados",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 39",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7307",
+   "c": "10.046.00",
+   "d": "Materiais de construção e congêneres: Acessórios para tubos (inclusive uniões, cotovelos, luvas ou mangas), de ferro fundido, ferro ou aço",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 40",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "73083000",
+   "c": "10.047.00",
+   "d": "Materiais de construção e congêneres: Portas e janelas, e seus caixilhos, alisares e soleiras de ferro fundido, ferro ou aço",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 41",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "73084000",
+   "c": "10.048.00",
+   "d": "Materiais de construção e congêneres: Material para andaimes, para armações (cofragens) e para escoramentos, (inclusive armações prontas, para estruturas de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para construção, exceto treliças de aç",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 42",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "730890",
+   "c": "10.048.00",
+   "d": "Materiais de construção e congêneres: Material para andaimes, para armações (cofragens) e para escoramentos, (inclusive armações prontas, para estruturas de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para construção, exceto treliças de aç",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 42",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7310",
+   "c": "10.051.00",
+   "d": "Materiais de construção e congêneres: Caixas diversas (tais como caixa de correio, de entrada de água, de energia, de instalação) de ferro fundido, ferro ou aço; próprias para a construção",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 43",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "73130000",
+   "c": "10.052.00",
+   "d": "Materiais de construção e congêneres: Arame farpado, de ferro ou aço, arames ou tiras, retorcidos, mesmo farpados, de ferro ou aço, dos tipos utilizados em cercas",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 44",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7314",
+   "c": "10.053.00",
+   "d": "Materiais de construção e congêneres: Telas metálicas, grades e redes, de fios de ferro ou aço",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 45",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "73151100",
+   "c": "10.054.00",
+   "d": "Materiais de construção e congêneres: Correntes de rolos, de ferro fundido, ferro ou aço",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 46",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "73151290",
+   "c": "10.055.00",
+   "d": "Materiais de construção e congêneres: Outras correntes de elos articulados, de ferro fundido, ferro ou aço",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 47",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "73158200",
+   "c": "10.056.00",
+   "d": "Materiais de construção e congêneres: Correntes de elos soldados, de ferro fundido, de ferro ou aço",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 48",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "731700",
+   "c": "10.057.00",
+   "d": "Materiais de construção e congêneres: Tachas, pregos, percevejos, escápulas, grampos ondulados ou biselados e artefatos semelhantes, de ferro fundido, ferro ou aço, mesmo com a cabeça de outra matéria, exceto cobre",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 49",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "7318",
+   "c": "10.058.00",
+   "d": "Materiais de construção e congêneres: Parafusos, pinos ou pernos, roscados, porcas, tira-fundos, ganchos roscados, rebites, chavetas, contrapinos ou troços, arruelas (anilhas) (incluindo as de pressão) e artigos semelhantes, de ferro fundido, ferro ou aço",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXI, subitem 50",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "16010000",
+   "c": "17.076.00",
+   "d": "Carnes e derivados: Enchidos (embutidos) e produtos semelhantes, de carne, de miudezas ou sangue; exceto salsicha, linguiça e mortadela",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "16010000",
+   "c": "17.077.00",
+   "d": "Carnes e derivados: Salsicha e linguiça, exceto as descritas no CEST 17.077.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 2",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "16010000",
+   "c": "17.077.01",
+   "d": "Carnes e derivados: Salsicha em lata",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "16010000",
+   "c": "17.078.00",
+   "d": "Carnes e derivados: Mortadela",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 4",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "1602",
+   "c": "17.079.00",
+   "d": "Carnes e derivados: Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06, 17.079.07 e 17.079.08",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 5",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "16023100",
+   "c": "17.079.01",
+   "d": "Carnes e derivados: Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus, exceto as descritas no CEST 17.079.08",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 6",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "16023210",
+   "c": "17.079.02",
+   "d": "Carnes e derivados: Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas, exceto as descritas no CEST 17.079.08.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 7",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "16023220",
+   "c": "17.079.03",
+   "d": "Carnes e derivados: Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas, exceto as descritas no CEST 17.079.08",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 8",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "02102000",
+   "c": "17.083.00",
+   "d": "Carnes e derivados: Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação, exceto os descritos no CEST 17.083.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 13",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "02109900",
+   "c": "17.083.00",
+   "d": "Carnes e derivados: Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação, exceto os descritos no CEST 17.083.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 13",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "1502",
+   "c": "17.083.00",
+   "d": "Carnes e derivados: Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação, exceto os descritos no CEST 17.083.01",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 13",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "02071",
+   "c": "17.087.02",
+   "d": "Carnes e derivados: Carnes de aves inteiras e com peso unitário superior a 3 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 20",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "02072",
+   "c": "17.087.02",
+   "d": "Carnes e derivados: Carnes de aves inteiras e com peso unitário superior a 3 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXII, subitem 20",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.00",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Farinha de trigo especial, em embalagem inferior ou igual a 1 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 1",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.01",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Farinha de trigo especial, em embalagem superior a 1 Kg e inferior a 5 kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 2",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.11",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Farinha de trigo comum, em embalagem inferior ou igual a 1 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 3",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.12",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Farinha de trigo comum, em embalagem superior a 1 Kg e inferior a 5 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 4",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.14",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Farinha de trigo doméstica especial, em embalagem inferior ou igual a 1 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 5",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.15",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Farinha de trigo doméstica especial, em embalagem superior a 1 Kg e inferior a 5 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 6",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.18",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Farinha de trigo doméstica com fermento, em embalagem inferior ou igual a 1 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 7",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.19",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Farinha de trigo doméstica com fermento, em embalagem superior a 1 Kg e inferior a 5 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 8",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.22",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Outras farinhas de trigo, em embalagem inferior ou igual a 1 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 9",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.23",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Outras farinhas de trigo, em embalagem superior a 1 Kg e inferior a 5 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 10",
+   "m": "20,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "190120",
+   "c": "17.046.05",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Misturas e Preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem inferior a 1 Kg.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 12",
+   "m": "35,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19019090",
+   "c": "17.046.05",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Misturas e Preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem inferior a 1 Kg.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 12",
+   "m": "35,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "190120",
+   "c": "17.046.06",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Misturas e Preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem inferior a 1 Kg.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 13",
+   "m": "35,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19019090",
+   "c": "17.046.06",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Misturas e Preparações para pães com menos de 80% de farinha de trigo na sua composição final, em embalagem inferior a 1 Kg.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 13",
+   "m": "35,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "190120",
+   "c": "17.046.10",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem inferior a 1 Kg.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 14",
+   "m": "35,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "19019090",
+   "c": "17.046.10",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem inferior a 1 Kg.",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 14",
+   "m": "35,00%",
+   "b": "MVA",
+   "bf": "MVA original da operação interna; nas interestaduais vale a MVA ajustada da tabela (4%, 7% ou 12%)"
+  },
+  {
+   "p": "11010010",
+   "c": "17.044.23",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Outras farinhas de trigo, em embalagem superior a 1 Kg e inferior a 5 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 1.9",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "19012000",
+   "c": "17.046.10",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem inferior a 1 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 2.3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "19019090",
+   "c": "17.046.10",
+   "d": "Farinha de trigo, misturas e preparações para bolos e pães: Misturas e preparações para pães com, no mínimo, 80% de farinha de trigo na sua composição final, em embalagem inferior a 1 Kg",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIII, subitem 2.3",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "04011010",
+   "c": "17.016.00",
+   "d": "Leite: Leite “longa vida” (UHT - “Ultra High Temperature”), em recipiente de conteúdo inferior ou igual a 2 litros",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIV, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  },
+  {
+   "p": "04012010",
+   "c": "17.016.00",
+   "d": "Leite: Leite “longa vida” (UHT - “Ultra High Temperature”), em recipiente de conteúdo inferior ou igual a 2 litros",
+   "f": "Portaria SEFAZ-ES 16-R/2019, Anexo Único, item XXIV, subitem 1",
+   "m": "",
+   "b": "",
+   "bf": "MVA não lida na tabela (pode ser preço sugerido, PMPF ou MVA por grupo): confira na fonte"
+  }
+ ],
+ "listas": [],
+ "beneficios": []
+}
