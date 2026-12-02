@@ -1,0 +1,634 @@
+[
+ {
+  "id": "ctn",
+  "nome": "Código Tributário Nacional (Lei 5.172/1966)",
+  "oficial": "Lei nº 5.172, de 25 de outubro de 1966",
+  "assunto": "Geral",
+  "artigos": 231,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc123",
+  "nome": "Simples Nacional (LC 123/2006)",
+  "oficial": "Lei Complementar nº 123, de 14 de dezembro de 2006",
+  "assunto": "Simples e MEI",
+  "artigos": 135,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc116",
+  "nome": "ISS (LC 116/2003)",
+  "oficial": "Lei Complementar nº 116, de 31 de julho de 2003",
+  "assunto": "ISS",
+  "artigos": 12,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc157",
+  "nome": "ISS: alterações (LC 157/2016)",
+  "oficial": "Lei Complementar nº 157, de 29 de dezembro de 2016",
+  "assunto": "ISS",
+  "artigos": 5,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc87",
+  "nome": "ICMS: Lei Kandir (LC 87/1996)",
+  "oficial": "Lei Complementar nº 87, de 13 de setembro de 1996",
+  "assunto": "ICMS",
+  "artigos": 40,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc160",
+  "nome": "ICMS: convênios e benefícios (LC 160/2017)",
+  "oficial": "Lei Complementar nº 160, de 7 de agosto de 2017",
+  "assunto": "ICMS",
+  "artigos": 11,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc192",
+  "nome": "ICMS: combustíveis (LC 192/2022)",
+  "oficial": "Lei Complementar nº 192, de 11 de março de 2022",
+  "assunto": "ICMS",
+  "artigos": 12,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc214",
+  "nome": "Reforma Tributária: IBS, CBS e IS (LC 214/2025)",
+  "oficial": "Lei Complementar nº 214, de 16 de janeiro de 2025",
+  "assunto": "Reforma tributária",
+  "artigos": 580,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc224",
+  "nome": "Majoração da presunção (LC 224/2025)",
+  "oficial": "Lei Complementar nº 224, de 2025",
+  "assunto": "Lucro Presumido",
+  "artigos": 14,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc101",
+  "nome": "Responsabilidade Fiscal (LC 101/2000)",
+  "oficial": "Lei Complementar nº 101, de 4 de maio de 2000",
+  "assunto": "Geral",
+  "artigos": 83,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l6830",
+  "nome": "Execução Fiscal (Lei 6.830/1980)",
+  "oficial": "Lei nº 6.830, de 22 de setembro de 1980",
+  "assunto": "Dívida e cobrança",
+  "artigos": 42,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l8137",
+  "nome": "Crimes contra a Ordem Tributária (Lei 8.137/1990)",
+  "oficial": "Lei nº 8.137, de 27 de dezembro de 1990",
+  "assunto": "Geral",
+  "artigos": 23,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l10637",
+  "nome": "PIS não cumulativo (Lei 10.637/2002)",
+  "oficial": "Lei nº 10.637, de 30 de dezembro de 2002",
+  "assunto": "PIS e COFINS",
+  "artigos": 66,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l10833",
+  "nome": "COFINS não cumulativa (Lei 10.833/2003)",
+  "oficial": "Lei nº 10.833, de 29 de dezembro de 2003",
+  "assunto": "PIS e COFINS",
+  "artigos": 113,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l10865",
+  "nome": "PIS/COFINS na importação (Lei 10.865/2004)",
+  "oficial": "Lei nº 10.865, de 30 de abril de 2004",
+  "assunto": "PIS e COFINS",
+  "artigos": 55,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l10147",
+  "nome": "PIS/COFINS monofásico (Lei 10.147/2000)",
+  "oficial": "Lei nº 10.147, de 21 de dezembro de 2000",
+  "assunto": "PIS e COFINS",
+  "artigos": 7,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l10485",
+  "nome": "PIS/COFINS monofásico: veículos e autopeças (Lei 10.485/2002)",
+  "oficial": "Lei nº 10.485, de 3 de julho de 2002",
+  "assunto": "PIS e COFINS",
+  "artigos": 7,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l9718",
+  "nome": "PIS/COFINS cumulativo (Lei 9.718/1998)",
+  "oficial": "Lei nº 9.718, de 27 de novembro de 1998",
+  "assunto": "PIS e COFINS",
+  "artigos": 20,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l9249",
+  "nome": "IRPJ e CSLL: presunção e JCP (Lei 9.249/1995)",
+  "oficial": "Lei nº 9.249, de 26 de dezembro de 1995",
+  "assunto": "IRPJ e CSLL",
+  "artigos": 37,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l9430",
+  "nome": "IRPJ e CSLL: apuração (Lei 9.430/1996)",
+  "oficial": "Lei nº 9.430, de 27 de dezembro de 1996",
+  "assunto": "IRPJ e CSLL",
+  "artigos": 100,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l9532",
+  "nome": "Imposto de renda (Lei 9.532/1997)",
+  "oficial": "Lei nº 9.532, de 10 de dezembro de 1997",
+  "assunto": "IRPJ e CSLL",
+  "artigos": 76,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l12973",
+  "nome": "IRPJ e CSLL: adaptação às normas contábeis (Lei 12.973/2014)",
+  "oficial": "Lei nº 12.973, de 13 de maio de 2014",
+  "assunto": "IRPJ e CSLL",
+  "artigos": 111,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l9250",
+  "nome": "Imposto de renda da pessoa física (Lei 9.250/1995)",
+  "oficial": "Lei nº 9.250, de 26 de dezembro de 1995",
+  "assunto": "Imposto de renda",
+  "artigos": 46,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l7713",
+  "nome": "Imposto de renda (Lei 7.713/1988)",
+  "oficial": "Lei nº 7.713, de 22 de dezembro de 1988",
+  "assunto": "Imposto de renda",
+  "artigos": 60,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "rir",
+  "nome": "Regulamento do Imposto de Renda (Decreto 9.580/2018)",
+  "oficial": "Decreto nº 9.580, de 22 de novembro de 2018",
+  "assunto": "Imposto de renda",
+  "artigos": 1049,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l10931",
+  "nome": "RET da incorporação imobiliária (Lei 10.931/2004)",
+  "oficial": "Lei nº 10.931, de 2 de agosto de 2004",
+  "assunto": "Imobiliário",
+  "artigos": 70,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l8212",
+  "nome": "Custeio da Previdência (Lei 8.212/1991)",
+  "oficial": "Lei nº 8.212, de 24 de julho de 1991",
+  "assunto": "Folha e previdência",
+  "artigos": 115,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l12546",
+  "nome": "Desoneração da folha: CPRB (Lei 12.546/2011)",
+  "oficial": "Lei nº 12.546, de 14 de dezembro de 2011",
+  "assunto": "Folha e previdência",
+  "artigos": 60,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l8036",
+  "nome": "FGTS (Lei 8.036/1990)",
+  "oficial": "Lei nº 8.036, de 11 de maio de 1990",
+  "assunto": "Folha e previdência",
+  "artigos": 54,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l11941",
+  "nome": "Parcelamentos e REFIS (Lei 11.941/2009)",
+  "oficial": "Lei nº 11.941, de 27 de maio de 2009",
+  "assunto": "Dívida e cobrança",
+  "artigos": 80,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l6404",
+  "nome": "Sociedades Anônimas (Lei 6.404/1976)",
+  "oficial": "Lei nº 6.404, de 15 de dezembro de 1976",
+  "assunto": "Societário",
+  "artigos": 315,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l10522",
+  "nome": "Cadin e pendências com a Fazenda (Lei 10.522/2002)",
+  "oficial": "Lei nº 10.522, de 2002",
+  "assunto": "Dívida e cobrança",
+  "artigos": 76,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l10666",
+  "nome": "Aposentadoria especial e FAP (Lei 10.666/2003)",
+  "oficial": "Lei nº 10.666, de 2003",
+  "assunto": "Folha e previdência",
+  "artigos": 16,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l11033",
+  "nome": "PIS/COFINS: retenção e crédito (Lei 11.033/2004)",
+  "oficial": "Lei nº 11.033, de 2004",
+  "assunto": "PIS e COFINS",
+  "artigos": 24,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l11438",
+  "nome": "Incentivos fiscais ao esporte (Lei 11.438/2006)",
+  "oficial": "Lei nº 11.438, de 2006",
+  "assunto": "Incentivos fiscais",
+  "artigos": 17,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l11457",
+  "nome": "Super-Receita (Receita Federal do Brasil) (Lei 11.457/2007)",
+  "oficial": "Lei nº 11.457, de 2007",
+  "assunto": "Geral",
+  "artigos": 55,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l11727",
+  "nome": "Alterações tributárias (Lei 11.727) (Lei 11.727/2008)",
+  "oficial": "Lei nº 11.727, de 2008",
+  "assunto": "Geral",
+  "artigos": 42,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l11774",
+  "nome": "Alterações tributárias (Lei 11.774) (Lei 11.774/2008)",
+  "oficial": "Lei nº 11.774, de 2008",
+  "assunto": "Geral",
+  "artigos": 24,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l11933",
+  "nome": "Alterações tributárias (Lei 11.933) (Lei 11.933/2009)",
+  "oficial": "Lei nº 11.933, de 2009",
+  "assunto": "Geral",
+  "artigos": 12,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l12213",
+  "nome": "Fundo do Idoso: incentivo fiscal (Lei 12.213/2010)",
+  "oficial": "Lei nº 12.213, de 2010",
+  "assunto": "Incentivos fiscais",
+  "artigos": 7,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l12715",
+  "nome": "Alterações tributárias (Lei 12.715) (Lei 12.715/2012)",
+  "oficial": "Lei nº 12.715, de 2012",
+  "assunto": "Geral",
+  "artigos": 81,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l12814",
+  "nome": "Limite do Lucro Presumido (Lei 12.814) (Lei 12.814/2013)",
+  "oficial": "Lei nº 12.814, de 2013",
+  "assunto": "Lucro Presumido",
+  "artigos": 10,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l13097",
+  "nome": "PIS/COFINS monofásico: alterações (Lei 13.097) (Lei 13.097/2015)",
+  "oficial": "Lei nº 13.097, de 2015",
+  "assunto": "PIS e COFINS",
+  "artigos": 169,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l13670",
+  "nome": "CPRB: alterações (Lei 13.670) (Lei 13.670/2018)",
+  "oficial": "Lei nº 13.670, de 2018",
+  "assunto": "Folha e previdência",
+  "artigos": 12,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l13709",
+  "nome": "Proteção de dados (LGPD) (Lei 13.709/2018)",
+  "oficial": "Lei nº 13.709, de 2018",
+  "assunto": "Geral",
+  "artigos": 92,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l13988",
+  "nome": "Transação tributária (Lei 13.988/2020)",
+  "oficial": "Lei nº 13.988, de 2020",
+  "assunto": "Dívida e cobrança",
+  "artigos": 38,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l14592",
+  "nome": "Alterações tributárias (Lei 14.592) (Lei 14.592/2023)",
+  "oficial": "Lei nº 14.592, de 2023",
+  "assunto": "Geral",
+  "artigos": 16,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l14759",
+  "nome": "Alterações tributárias (Lei 14.759) (Lei 14.759/2023)",
+  "oficial": "Lei nº 14.759, de 2023",
+  "assunto": "Geral",
+  "artigos": 2,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l14784",
+  "nome": "Desoneração da folha: prorrogação (Lei 14.784) (Lei 14.784/2023)",
+  "oficial": "Lei nº 14.784, de 2023",
+  "assunto": "Folha e previdência",
+  "artigos": 7,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l14973",
+  "nome": "Compensação da desoneração (Lei 14.973) (Lei 14.973/2024)",
+  "oficial": "Lei nº 14.973, de 2024",
+  "assunto": "Folha e previdência",
+  "artigos": 51,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l15270",
+  "nome": "Reforma do Imposto de Renda (Lei 15.270) (Lei 15.270/2025)",
+  "oficial": "Lei nº 15.270, de 2025",
+  "assunto": "Imposto de renda",
+  "artigos": 1,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l6321",
+  "nome": "PAT: Programa de Alimentação do Trabalhador (Lei 6.321/1976)",
+  "oficial": "Lei nº 6.321, de 1976",
+  "assunto": "Incentivos fiscais",
+  "artigos": 7,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l7689",
+  "nome": "CSLL: instituição (Lei 7.689) (Lei 7.689/1988)",
+  "oficial": "Lei nº 7.689, de 1988",
+  "assunto": "IRPJ e CSLL",
+  "artigos": 12,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l8069",
+  "nome": "ECA: incentivo fiscal (Lei 8.069) (Lei 8.069/1990)",
+  "oficial": "Lei nº 8.069, de 1990",
+  "assunto": "Incentivos fiscais",
+  "artigos": 328,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l8313",
+  "nome": "Lei Rouanet (Lei 8.313/1991)",
+  "oficial": "Lei nº 8.313, de 1991",
+  "assunto": "Incentivos fiscais",
+  "artigos": 44,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l8685",
+  "nome": "Lei do Audiovisual (Lei 8.685/1993)",
+  "oficial": "Lei nº 8.685, de 1993",
+  "assunto": "Incentivos fiscais",
+  "artigos": 17,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l8981",
+  "nome": "Legislação tributária federal (Lei 8.981) (Lei 8.981/1995)",
+  "oficial": "Lei nº 8.981, de 1995",
+  "assunto": "Geral",
+  "artigos": 117,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l9065",
+  "nome": "Compensação de prejuízos e juros (Lei 9.065) (Lei 9.065/1995)",
+  "oficial": "Lei nº 9.065, de 1995",
+  "assunto": "IRPJ e CSLL",
+  "artigos": 18,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "l9715",
+  "nome": "PIS/Pasep (Lei 9.715) (Lei 9.715/1998)",
+  "oficial": "Lei nº 9.715, de 1998",
+  "assunto": "PIS e COFINS",
+  "artigos": 18,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "cv142",
+  "nome": "ICMS: substituição tributária e CEST (Convênio ICMS 142/2018)",
+  "oficial": "Convênio ICMS 142/18, do CONFAZ",
+  "assunto": "ICMS (CONFAZ)",
+  "artigos": 37,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "cv143",
+  "nome": "EFD ICMS/IPI: Convênio ICMS 143/2006",
+  "oficial": "Convênio ICMS 143/06, do CONFAZ",
+  "assunto": "ICMS (CONFAZ)",
+  "artigos": 11,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "aj002",
+  "nome": "EFD ICMS/IPI: Ajuste SINIEF 02/2009",
+  "oficial": "Ajuste SINIEF 02/09, do CONFAZ",
+  "assunto": "ICMS (CONFAZ)",
+  "artigos": 25,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "aj007",
+  "nome": "Nota Fiscal Eletrônica: Ajuste SINIEF 07/2005",
+  "oficial": "Ajuste SINIEF 07/05, do CONFAZ",
+  "assunto": "ICMS (CONFAZ)",
+  "artigos": 47,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "ricmssc",
+  "nome": "ICMS de Santa Catarina: Regulamento (RICMS-SC, Decreto 2.870/2001)",
+  "oficial": "Decreto nº 2.870, de 27 de agosto de 2001 (RICMS-SC): corpo do regulamento",
+  "assunto": "ICMS de Santa Catarina",
+  "artigos": 169,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "ricmssc2",
+  "nome": "RICMS-SC, Anexo 2: Benefícios fiscais",
+  "oficial": "RICMS-SC (Decreto 2.870/2001), Anexo 2: Benefícios fiscais",
+  "assunto": "ICMS de Santa Catarina",
+  "artigos": 447,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "ricmssc3",
+  "nome": "RICMS-SC, Anexo 3: Substituição tributária",
+  "oficial": "RICMS-SC (Decreto 2.870/2001), Anexo 3: Substituição tributária",
+  "assunto": "ICMS de Santa Catarina",
+  "artigos": 102,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "d11158",
+  "nome": "TIPI: Tabela de Incidência do IPI (Decreto 11.158/2022)",
+  "oficial": "Decreto nº 11.158, de 29 de julho de 2022",
+  "assunto": "IPI",
+  "artigos": 7,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "d12808",
+  "nome": "Redução de incentivos e benefícios tributários da União (Decreto 12.808/2025)",
+  "oficial": "Decreto nº 12.808, de 29 de dezembro de 2025",
+  "assunto": "Reforma tributária",
+  "artigos": 18,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "d12955",
+  "nome": "Regulamento da CBS (Decreto 12.955/2026)",
+  "oficial": "Decreto nº 12.955, de 29 de abril de 2026",
+  "assunto": "Reforma tributária",
+  "artigos": 620,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "cf",
+  "nome": "Constituição Federal de 1988",
+  "oficial": "Constituição da República Federativa do Brasil de 1988",
+  "assunto": "Constituição",
+  "artigos": 276,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc167",
+  "nome": "Empresa Simples de Crédito (LC 167/2019)",
+  "oficial": "Lei Complementar nº 167, de 24 de abril de 2019",
+  "assunto": "Simples e MEI",
+  "artigos": 14,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "lc227",
+  "nome": "Reforma Tributária: segunda lei complementar (LC 227/2026)",
+  "oficial": "Lei Complementar nº 227, de 2026",
+  "assunto": "Reforma tributária",
+  "artigos": 182,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "d3048",
+  "nome": "Regulamento da Previdência Social (Decreto 3.048/1999)",
+  "oficial": "Decreto nº 3.048, de 6 de maio de 1999",
+  "assunto": "Folha e previdência",
+  "artigos": 471,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "d7212",
+  "nome": "Regulamento do IPI (Decreto 7.212/2010)",
+  "oficial": "Decreto nº 7.212, de 15 de junho de 2010",
+  "assunto": "IPI",
+  "artigos": 657,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "d8426",
+  "nome": "PIS/COFINS sobre receitas financeiras (Decreto 8.426/2015)",
+  "oficial": "Decreto nº 8.426, de 1º de abril de 2015",
+  "assunto": "PIS e COFINS",
+  "artigos": 3,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "d10410",
+  "nome": "Alterações do Regulamento da Previdência (Decreto 10.410/2020)",
+  "oficial": "Decreto nº 10.410, de 30 de junho de 2020",
+  "assunto": "Folha e previdência",
+  "artigos": 7,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "ec87",
+  "nome": "Emenda Constitucional 87/2015 (DIFAL)",
+  "oficial": "Emenda Constitucional nº 87, de 16 de abril de 2015",
+  "assunto": "Constituição",
+  "artigos": 3,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "ec132",
+  "nome": "Emenda Constitucional 132/2023 (Reforma Tributária)",
+  "oficial": "Emenda Constitucional nº 132, de 20 de dezembro de 2023",
+  "assunto": "Constituição",
+  "artigos": 23,
+  "baixadoEm": "2026-11-21"
+ },
+ {
+  "id": "ricmspr",
+  "nome": "ICMS do Paraná: Regulamento (RICMS-PR, Decreto 7.871/2017)",
+  "oficial": "Decreto nº 7.871, de 29 de setembro de 2017 (RICMS-PR): corpo do regulamento, sem os anexos",
+  "assunto": "ICMS do Paraná",
+  "artigos": 608,
+  "baixadoEm": "2026-11-21"
+ }
+]
